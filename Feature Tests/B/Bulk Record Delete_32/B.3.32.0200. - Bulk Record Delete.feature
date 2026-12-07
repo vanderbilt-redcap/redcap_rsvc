@@ -268,7 +268,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
  Scenario: #SETUP adding new records to arm 2
         Given I login to REDCap with the user "Test_Admin"
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 5."
@@ -277,7 +277,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 5 successfully added."
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 6."
@@ -286,7 +286,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 6 successfully added."     
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 7."
@@ -295,7 +295,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 7 successfully added."
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 8."
@@ -304,7 +304,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 8 successfully added."  
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 9."
@@ -313,7 +313,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 9 successfully added." 
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 10."
@@ -322,7 +322,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 10 successfully added."
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 11."

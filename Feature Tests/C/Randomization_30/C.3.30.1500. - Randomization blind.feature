@@ -46,7 +46,7 @@ Feature: C.3.30.1500.	User Interface: The system shall support blinded and open 
 
                 #SETUP -  Create a record and randomize with both Open and Blinded Randomization fields.
                 When I click on the link labeled "Add / Edit Records"
-                And I select "2" on the dropdown field labeled "Choose an existing Record ID"
+                And I select "2" on the dropdown field labeled "Select an existing record (Record ID)"
                 And I click the bubble for the row labeled "Demographics" on the column labeled "Status"
                 And I select the radio option "Yes" for the field labeled "Stratification 1"
                 And I click on the button labeled "Save & Exit Form"
@@ -71,7 +71,7 @@ Feature: C.3.30.1500.	User Interface: The system shall support blinded and open 
                 Given I logout
                 And I login to REDCap with the user "Test_User2"
                 And I click on the link labeled "Add / Edit Records"
-                And I select "2" on the dropdown field labeled "Choose an existing Record ID"
+                And I select "2" on the dropdown field labeled "Select an existing record (Record ID)"
                 And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
 
                 #Verify the user can only see a concealed allocation code in the record with no visible group assignment.
@@ -91,7 +91,7 @@ Feature: C.3.30.1500.	User Interface: The system shall support blinded and open 
 
         Scenario: #C.3.30.1500.0200. For an open model, users without setup rights can view the assigned group allocation directly in the record and reports.
                 Given I click on the link labeled "Add / Edit Records"
-                And I select "2" on the dropdown field labeled "Choose an existing Record ID"
+                And I select "2" on the dropdown field labeled "Select an existing record (Record ID)"
                 And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
 
                 #Verify the user can see the assigned group allocation code directly in the record

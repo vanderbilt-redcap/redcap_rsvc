@@ -41,7 +41,7 @@ Feature: C.3.30.1400 – User Interface: The system shall support single randomi
     Scenario:#C.3.30.1400.0100. A record can be randomized across distinct models (e.g., Model A, Model B).
         #Randomizing to first model
         When I click on the link labeled "Add / Edit Records"
-        And I select "1" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "1" on the dropdown field labeled "Select an existing record (Record ID)"
         And I click the bubble for the row labeled "Demographics" on the column labeled "Status"
         And I select the radio option "Yes" for the field labeled "Stratification 1"
         And I click on the button labeled "Save & Exit Form"
@@ -71,7 +71,7 @@ Feature: C.3.30.1400 – User Interface: The system shall support single randomi
 
     Scenario:#C.3.30.1400.0200. The system shall prevent a record from being randomized more than once within the same model.
         When I click on the link labeled "Add / Edit Records"
-        And I select "1" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "1" on the dropdown field labeled "Select an existing record (Record ID)"
         And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
         Then I should see "Already randomized"
         And I should NOT see a button labeled "Randomize"

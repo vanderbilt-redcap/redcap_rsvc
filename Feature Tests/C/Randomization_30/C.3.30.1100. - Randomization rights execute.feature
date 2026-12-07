@@ -42,7 +42,7 @@ Feature: C.3.30.1100.	User Interface: The system shall ensure users with Randomi
     And I click on the link labeled "C.3.30.1100."
     #Create Record for one stratum
     When I click on the link labeled "Add / Edit Records"
-    And I select "1" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "1" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Demographics" on the column labeled "Status"
     And I select the radio option "Yes" for the field labeled "Stratification 1"
     And I click on the button labeled "Save & Exit Form"
@@ -58,7 +58,7 @@ Feature: C.3.30.1100.	User Interface: The system shall ensure users with Randomi
     And I click on the link labeled "My Projects"
     And I click on the link labeled "C.3.30.1100."
     And I click on the link labeled "Add / Edit Records"
-    And I select "2" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "2" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Demographics" on the column labeled "Status"
     And I select the radio option "Yes" for the field labeled "Stratification 1"
     And I click on the button labeled "Save & Exit Form"
@@ -78,7 +78,7 @@ Feature: C.3.30.1100.	User Interface: The system shall ensure users with Randomi
   Scenario: C.3.30.1100.0400 User with randomize rights cannot modify randomized record.
     #Verify "Randomization group" field is populated with an expected value (i.e., what was selected from the allocation table).
     When I click on the link labeled "Add / Edit Records"
-    And I select "2" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "2" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
     Then I should see "Already randomized"
     And I should see a radio labeled "Drug A" in the row labeled "Already randomized" that is disabled

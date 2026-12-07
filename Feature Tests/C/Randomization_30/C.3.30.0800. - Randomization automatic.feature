@@ -39,7 +39,7 @@ Feature: User Interface: The system shall ensure users with Randomization Setup 
 
   Scenario: C.3.30.0800.0100. Manual only, using Randomize button (default)
     When I click on the link labeled "Add / Edit Records"
-    And I select "1" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "1" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
     Then I should see "Randomization group 1"
 
@@ -171,7 +171,7 @@ Feature: User Interface: The system shall ensure users with Randomization Setup 
     And I click on the link labeled "My Projects"
     And I click on the link labeled "C.3.30.0800"
     And I click on the link labeled "Add / Edit Records"
-    And I select "8" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "8" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Survey" instrument on the column labeled "Status"
     Then I should see "Already randomized"
     And I should see the radio labeled "Go to:" with option "Survey B" selected
@@ -228,7 +228,7 @@ Feature: User Interface: The system shall ensure users with Randomization Setup 
     And I click on the link labeled "My Projects"
     And I click on the link labeled "C.3.30.0800"
     And I click on the link labeled "Add / Edit Records"
-    And I select "7" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "7" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Survey" on the column labeled "Status"
     Then I should see the radio labeled "Will you complete the survey?" with option "Yes" selected
     Then I should see the radio labeled "Go to" with option "Survey A" unselected
@@ -251,7 +251,7 @@ Feature: User Interface: The system shall ensure users with Randomization Setup 
     And I click on the link labeled "My Projects"
     And I click on the link labeled "C.3.30.0800"
     And I click on the link labeled "Add / Edit Records"
-    And I select "7" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "7" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Survey" on the column labeled "Status"
     Then I should see a button labeled "Randomize"
     And I click on the "Randomize" button for the field labeled "Go to"
