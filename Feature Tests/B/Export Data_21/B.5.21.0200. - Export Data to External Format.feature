@@ -15,11 +15,11 @@ Feature: User Interface: The system shall allow data to be exported in the follo
             | A | All data (all records and fields) |
 
         Given I click on the button labeled "Export Data" for the report named "All data (all records and fields)"
-        And I click on the radio labeled "CSV / Microsoft Excel (raw data)"
+        And I click on the radio labeled "CSV / Microsoft Excel (raw values)"
         And I click on the button labeled "Export Data"
         Then I should see "Data export was successful!"
 
-        Given I click on the download icons to receive the files for the "CSV / Microsoft Excel (raw data)" format
+        Given I click on the download icons to receive the files for the "CSV / Microsoft Excel (raw values)" format
         Then I should see a downloaded file named "B5210200100_DATA_yyyy-mm-dd_hhmm.csv"
         #Manual: Close file
 
