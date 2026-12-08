@@ -1,4 +1,4 @@
-Feature: User Interface: The system shall support configuration of attachment file upload functionality within the Data Resolution Workflow (DRW).
+Feature: User Interface: The system shall support configurable file attachment functionality for data queries within the Data Resolution Workflow (DRW).
 
     As a REDCap administrator
     I want to enable or disable attachment uploads and limit their size for data query responses
