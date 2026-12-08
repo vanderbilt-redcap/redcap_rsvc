@@ -121,6 +121,6 @@ Feature: B.2.6.0500. Project Level:  The system shall support adding and removin
       | 4_NoAccess_Noexport     | [No users assigned] |
       | TestRole                | [No users assigned] |
 
-    And I should see "User's privileges will remain the same"
+    And I should see "Privileges retained after role removal"
     And I click on the button labeled "Close"
 #End
