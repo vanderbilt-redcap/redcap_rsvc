@@ -77,7 +77,7 @@ Feature: C.3.31.1500. Project Setup: The system shall support assigning user pri
         And I click on the button labeled "Edit user privileges"
         And I check the checkbox labeled "Setup / Mapping"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_user1" was successfully edited'
+        Then I should see 'The project rights for user "test_user1" were successfully updated'
     #VERIFY LOG
         When I click on the link labeled "Logging"
         Then I should see a table header and rows containing the following values in the logging table:
@@ -104,7 +104,7 @@ Feature: C.3.31.1500. Project Setup: The system shall support assigning user pri
         And I check the checkbox labeled "Adjudicate Data"
         And I check the User Right named "Logging"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_user1" was successfully edited'
+        Then I should see 'The project rights for user "test_user1" were successfully updated'
 
     #VERIFY LOG
         When I click on the link labeled "Logging"
