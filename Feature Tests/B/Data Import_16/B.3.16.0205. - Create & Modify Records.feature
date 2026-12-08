@@ -18,9 +18,6 @@ Feature: User Interface: The system shall allow data to be uploaded in real-time
         When I click on the link labeled "Record Status Dashboard"
         Then I should see "No records exist yet"
 
-       # When I click on the link labeled "Data Import Tool"
-        #Then I should see "Download your Data Import Template"
-
         # #FUNCTIONAL REQUIREMENT
         # ##ACTION - Cancel import
         # #B.3.16.0100 CROSSFUNCTIONAL
