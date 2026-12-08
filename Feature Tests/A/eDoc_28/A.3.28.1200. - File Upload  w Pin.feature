@@ -206,7 +206,7 @@ Feature: A.3.28.1200. Control Center: The system shall support Record-level Lock
     Then I should see "Instrument locked by test_admin"
     And I should see "E-signed by test_admin"
     When I click on the button labeled "Unlock form"
-    Then I should see "Unlocking this form will also negate the current e-signature"
+    Then I should see "Unlock this form and invalidate the existing e-signature for this record?"
     When I click on the button labeled "Unlock"
     Then I should see "UNLOCK SUCCESSFUL!"
     When I click on the button labeled "Close"
