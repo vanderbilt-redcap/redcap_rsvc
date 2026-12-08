@@ -188,7 +188,7 @@ Feature: A.3.28.1200. Control Center: The system shall support Record-level Lock
     When I click on the button labeled "Choose action for record"
     And I click on the link labeled "Unlock entire record"
     And I click on the button labeled "Unlock entire record"
-    Then I should see 'Record "3" is now UNLOCKED'
+    Then I should see 'Record “3” is now unlocked'
     #REDCap reloads the record home page after displaying the confirmation.
     And I wait for 5 seconds
     When I click on the button labeled "Choose action for record"
