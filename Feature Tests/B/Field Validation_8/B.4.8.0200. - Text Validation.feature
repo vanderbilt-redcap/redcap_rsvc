@@ -100,43 +100,43 @@ Feature: User Interface: The system shall support text validation for text field
         Then I should see "Adding new Record ID 6"
 
         When I enter "2023-09-01" into the data entry form field labeled "date YMD"
-        And I should see "The value you provided is outside the suggested range (2023-08-01 - 2023-08-31). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 2023-08-01. Maximum: 2023-08-31. This value is admissible, but you may wish to double check it."
         And I click on the button labeled "Close"
 
         When I enter "2023-08-02 01:03" into the data entry form field labeled "Datetime"
-        And I should see "The value you provided is outside the suggested range (2023-09-01 01:01 - 2023-09-30 01:59). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 2023-09-01 01:01. Maximum: 2023-09-30 01:59. This value is admissible, but you may wish to double check it."
         And I click on the button labeled "Close"
 
         When I enter "2023-10-02 01:03:01" into the data entry form field labeled "Datetime YMD HMSS"
-        And I should see "The value you provided is outside the suggested range (2023-09-01 11:01:01 - 2023-09-30 11:01:01). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 2023-09-01 11:01:01. Maximum: 2023-09-30 11:01:01. This value is admissible, but you may wish to double check it."
         And I click on the button labeled "Close"
 
         When I enter "101" into the data entry form field labeled "Integer"
-        And I should see "The value you provided is outside the suggested range (1 - 100). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 1. Maximum: 100. This value is admissible, but you may wish to double check it."
         And I click on the button labeled "Close"
 
         When I enter "6" into the data entry form field labeled "Number"
-        And I should see "The value you provided is outside the suggested range (1 - 5). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 1. Maximum: 5. This value is admissible, but you may wish to double check it."
         And I click on the button labeled "Close"
 
         When I enter "5.1" into the data entry form field labeled "Number Decimal"
-        And I should see "The value you provided is outside the suggested range (1.0 - 5.0). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 1.0. Maximum: 5.0. This value is admissible, but you may wish to double check it."
         And I click on the button labeled "Close"
 
         When I enter "5,1" into the data entry form field labeled "Number Comma"
-        And I should see "The value you provided is outside the suggested range (1,0 - 2,0). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 1,0. Maximum: 2,0. This value is admissible, but you may wish to double check it."
         And I click on the button labeled "Close"
 
         When I enter "07:05" into the data entry form field labeled "Time HH:MM"
-        And I should see "The value you provided is outside the suggested range (08:05 - 23:00). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 08:05. Maximum: 23:00. This value is admissible, but you may wish to double check it."
         And I click on the button labeled "Close"
 
         When I enter "01:59" into the data entry form field labeled "Time MM:SS"
-        And I should see "The value you provided is outside the suggested range (02:01 - 59:00). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 02:01. Maximum: 59:00. This value is admissible, but you may wish to double check it."
         And I click on the button labeled "Close"
 
         When I enter "07:59:59" into the data entry form field labeled "Time HH:MM:SS"
-        And I should see "The value you provided is outside the suggested range (08:01:01 - 23:00:00). This value is admissible, but you may wish to double check it."
+        And I should see "The value is outside the suggested range. Minimum: 08:01:01. Maximum: 23:00:00. This value is admissible, but you may wish to double check it."
         When I click on the button labeled "Close"
 
         And I click on the button labeled "Save & Exit Form"
