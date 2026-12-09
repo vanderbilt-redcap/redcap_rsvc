@@ -47,10 +47,10 @@ Feature: C.3.31.2300. User Interface: The system shall support up to five previe
 
     Scenario: C.3.31.2300. User Interface: The system shall support up to five preview fields per CDP-enabled project.
         When I click on the button labeled "Set up mapping for Clinical Data Pull (CDP)"
-        And I click on the button labeled "Add field"
+        And I click on the button labeled "Add another preview field"
         And I click on the button labeled "Select..."
         And I click on "address-city"
-        And I click on the button labeled "Add field"
+        And I click on the button labeled "Add another preview field"
         And I click on the button labeled "Select..."
         And I click on "address-state"
         Then I should see "name-given"

@@ -41,7 +41,7 @@ Feature: C.3.31.2200. User Interface: The system shall support optional preview 
         When I click on the button labeled "Set up mapping for Clinical Data Pull (CDP)"
         Then I should see "Clinical Data Pull from EHR"
         And I should see "Preview Fields (optional):"
-        When I click on the button labeled "Add field"
+        When I click on the button labeled "Add another preview field"
         And I click on the button labeled "Select..."
         And I click on "address-state"
         And I click on the button labeled "Save"
