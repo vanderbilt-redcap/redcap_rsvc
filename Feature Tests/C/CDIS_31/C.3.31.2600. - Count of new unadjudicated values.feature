@@ -73,10 +73,10 @@ Feature: C.3.31.2600. User Interface: The system shall support displaying a coun
         And I click on the button labeled "Cancel"
         And I wait for 2 seconds
     #Validation of count of new unadjudicated values while in the record
-        Then I should see "3 new items from source system"
+        Then I should see "New items from the source system: 3"
     #Validation of count of new unadjudicated values while on the record home page
         When I click on the button labeled "Save & Exit Form"
-        Then I should see "3 new items from source system"
+        Then I should see "New items from the source system: 3"
     #Validation of count of new unadjudicated values while on the record status dashboard
         When I click on the link labeled "Record Status Dashboard"
         Then I should see "3" in the column labeled "New items from EHR" and the row labeled "1"

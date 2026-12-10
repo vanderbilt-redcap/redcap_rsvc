@@ -162,8 +162,8 @@ Feature: User Interface: The system shall support the ability to identify data a
     Given I click on the link labeled "Data Exports, Reports, and Stats"
     And I click on the button labeled "Export Data" in the row labeled "All data (all records and fields)"
 
-    And I check the checkbox labeled "Shift all dates by value between 0 and 364 days"
-    And I check the checkbox labeled "Also shift all survey completion timestamps by value between 0 and 364 days"
+    And I check the checkbox labeled "Shift all dates (range in days: 0 to 364)"
+    And I check the checkbox labeled "Also shift all survey completion timestamps (range in days: 0 to 364)"
     And I click on the radio labeled "CSV / Microsoft Excel (raw values)"
     And I click on the button labeled "Export Data"
     Then I should see "Data export was successful!"

@@ -40,7 +40,7 @@ Feature: B.3.14.1400. - User Interface: The system shall display the currently s
         ##ACTION: Rename the currently selected record
         When I click on the button labeled "Choose action for record"
         And I click on the link labeled "Rename record"
-        Then I should see 'Rename record "2"'
+        Then I should see 'Rename record “2”'
 
         Given I clear field and enter "2.A" into the input field labeled 'Rename record "2"'
         And I click on the button labeled "Rename record"

@@ -47,7 +47,7 @@ Feature: C.3.26.1100.	Project Settings – File Repository: The system shall all
                 And I click on the link labeled "File Repository"
                 And I click the button labeled "Select files to upload" to select and upload "import_files/RandomizationAllocationTemplate_new.csv" to File Repository and see that the upload failed
                 Then I should see "File could not be loaded because it is too large"
-                And I should see "Files must be smaller than 1 MB for uploading."
+                And I should see "File could not be loaded because it is too large (1.456 MB). The upload limit is 1 MB."
 
         ##VERIFY files that fall within the new, overridden limit can still be uploaded successfully
                 When I click the button labeled "Select files to upload" to select and upload the following file to the File Repository: 

@@ -109,7 +109,7 @@ Feature: User Interface: The system shall support the e-Consent Framework to cus
     When I locate the bubble for the "Pdfs And Combined Signatures Pdf" instrument on event "Event 1" for record ID "1" and click on the bubble
     And I should see "Editing existing Record ID 1."
     Then I should see "Custom_" in the row labeled "Participant Consent file"
-    Then I should see "pid13_formCoordinatorSign..."
+    Then I should see "pid13_formCoordinator_Sig..."
 
   Scenario: Verification e-Consent saved and logged correctly
       ##VERIFY_FiRe

@@ -50,7 +50,7 @@ Feature: Design forms Using Data Dictionary and Online Designer
         When I click on the button labeled "Submit Changes for Review"
         And I click on the button labeled "Submit"
 
-        Given I should see "As an Administrator, you may review and approve changes made to the project. To do so, navigate to the Project Modification Module."
+        Given I should see "Administrators can review and approve the project changes. To review them, open the Project Modification Module."
         And I click on the button labeled "Project Modification Module"
         And I click on the button labeled "COMMIT CHANGES"
         Then I should see "COMMIT CHANGES TO PROJECT?"

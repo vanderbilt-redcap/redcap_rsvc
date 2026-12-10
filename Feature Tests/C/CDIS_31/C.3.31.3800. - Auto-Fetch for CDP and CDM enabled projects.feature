@@ -12,7 +12,6 @@ Scenario: Setup
         And I select "Enable" on the dropdown field labeled "Clinical Data Mart"
         And I select "No, do not display 'email address' option in EHR source field list" on the dropdown field labeled "Allow the patient's email address to be imported from the EHR?"
         And I select "Enable" on the dropdown field labeled "Enable Instant Adjudication for all CDP projects?"
-        And I enter "1" into the input field labeled "Every"
         And I click on the button labeled "Save Changes"
 
     #SET UP SMARTHEALTH IT IN CONTROL CENTER

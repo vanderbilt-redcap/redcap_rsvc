@@ -76,7 +76,7 @@ Scenario: B.2.6.0600. User Interface: The system shall support instrument level 
     Then I should see a button labeled "Delete data for THIS FORM only"
 
     When I click on the button labeled "Delete data for THIS FORM only"
-    Then I should see 'DELETE ALL DATA ON THIS FORM FOR RECORD "1"?'
+    Then I should see 'Delete all data on this form for record “1”?'
 
     When I click on the button labeled "Delete data for THIS FORM only"
     And I click on the link labeled "Logging"

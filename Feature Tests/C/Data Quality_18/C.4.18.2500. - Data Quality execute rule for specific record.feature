@@ -55,7 +55,7 @@ Feature: User Interface: The system shall support executing a Data Quality rule 
 
         ##Action: Fix calculations for record 1
         When I click on the button labeled "Fix calcs now for selected record(s)"
-        Then I should see "7 calculated values were successfully fixed."
+        Then I should see "Calculated values fixed: 7"
         And I should see "The data quality rule is now automatically re-running to ensure that all calculated field values were updated correctly.)"
         And I click on the button labeled "Close"
         #Validate the values in the Data Quality Rules Table updated after calculations ran
