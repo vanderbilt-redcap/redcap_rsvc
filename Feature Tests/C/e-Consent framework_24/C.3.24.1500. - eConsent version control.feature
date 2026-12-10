@@ -116,7 +116,7 @@ Feature: User Interface: The system shall support the e-Consent Framework for ve
       | .pdf |                                  |      1 | Participant Consent (Event 1 (Arm 1: Arm 1)) | FirstName LastName, 2000-01-01 | test 1  | e-Consent Participant |
 
   Scenario:
-    When I click on the link labeled "pid13_formParticipantConsent_id1_"
+    When I click on the link labeled "pid13_formParticipant_Consent_id1_"
     Then I should see the following values in the last file downloaded
       | This is my test 1 consent form |
     #Manual: Close document
@@ -239,7 +239,7 @@ Feature: User Interface: The system shall support the e-Consent Framework for ve
       | .pdf |                                  |      1 | Participant Consent (Event 1 (Arm 1: Arm 1)) | FirstName LastName, 2000-01-01 | test 1  | e-Consent Participant |
 
   Scenario:
-    When I click on the link labeled "pid13_formParticipantConsent_id2_"
+    When I click on the link labeled "pid13_formParticipant_Consent_id2_"
     Then I should see the following values in the last file downloaded
       | Version: test 2 |
     #Manual: Close document
@@ -360,7 +360,7 @@ Feature: User Interface: The system shall support the e-Consent Framework for ve
       | .pdf |                                  |      1 | Participant Consent (Event 1 (Arm 1: Arm 1)) | FirstName LastName, 2000-01-01 | test 1  | e-Consent Participant |
 
   Scenario:
-    When I click on the link labeled "pid13_formParticipantConsent_id3_"
+    When I click on the link labeled "pid13_formParticipant_Consent_id3_"
     Then I should see the following values in the last file downloaded
       # Make sure the DOB is followed immediatly by "Participant", verifying that the consent "Version:" is omitted. 
       | 2000-01-01, Participant |

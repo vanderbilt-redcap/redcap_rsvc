@@ -65,7 +65,7 @@ Feature: User Interface: The system shall support the e-Consent Framework to pro
             | .pdf |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1)) | 2000-01-01             |         | e-Consent |
 
 
-        When I click on the link labeled "pid13_formParticipantConsent_id1"
+        When I click on the link labeled "pid13_formParticipant_Consent_id1"
         Then I should see the following values in the last file downloaded
           | \n2) First Name FirstName\n3)   |
 

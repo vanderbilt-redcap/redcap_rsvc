@@ -79,7 +79,7 @@ Feature: C.3.24.0505. User Interface: The system shall support the e-Consent Fra
             | Name | PDF utilized e-Consent Framework | Record | Survey Completed                             | Identifier (Name, DOB)         | Version | Type                  |
             | .pdf |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1)) | FirstName LastName, 2000-01-01 |         | e-Consent Participant |
 
-        When I click on the link labeled "pid13_formParticipantConsent_id1"
+        When I click on the link labeled "pid13_formParticipant_Consent_id1"
         Then I should see the following values in the last file downloaded
           | PID 13 - LastName   |
           | Participant Consent |

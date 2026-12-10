@@ -180,7 +180,7 @@ Feature: User Interface: The system shall support the e-Consent Framework abilit
             | .pdf |                                  | 1      | Coordinator Signature (Event 1 (Arm 1: Arm 1)) |                               |         | e-Consent Coordinator |
             | .pdf |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1))   | FirstName LastName, 2000-01-01 |         | e-Consent Participant |
 
-        When I click on the link labeled "pid13_formParticipantConsent_id1_"
+        When I click on the link labeled "pid13_formParticipant_Consent_id1_"
         And I wait for 1 second
         Then I should see the following values in the last file downloaded
           | PID 13 - LastName   |

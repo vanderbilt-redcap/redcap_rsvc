@@ -163,14 +163,14 @@ Feature: C.3.24.0305. User Interface: The system shall support the e-Consent Fra
         And I click on the link labeled "PDF Snapshot Archive"
         Then I should see a table header and rows containing the following values in a table:
             | Name                              | PDF utilized e-Consent Framework | Record | Survey Completed                             | Identifier (Name, DOB) | Version | Type      |
-            | pid13_formParticipantConsent_id2_ |                                  | 2      | Participant Consent (Event 1 (Arm 1: Arm 1)) |                        |         | e-Consent |
-            | pid13_formParticipantConsent_id1_ |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1)) |                        |         | e-Consent |
+            | pid13_formParticipant_Consent_id2_ |                                  | 2      | Participant Consent (Event 1 (Arm 1: Arm 1)) |                        |         | e-Consent |
+            | pid13_formParticipant_Consent_id1_ |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1)) |                        |         | e-Consent |
 
 
-        Given I click on the link labeled "_formParticipantConsent_id1_"
+        Given I click on the link labeled "_formParticipant_Consent_id1_"
         And I should see a signature for the "Participant signature field" field in the downloaded PDF for record "1" and survey "Participant Consent"
 
-        Given I click on the link labeled "_formParticipantConsent_id2_"
+        Given I click on the link labeled "_formParticipant_Consent_id2_"
         And I should see a signature for the "Participant signature field" field in the downloaded PDF for record "2" and survey "Participant Consent"
         #Manual: Close document
 

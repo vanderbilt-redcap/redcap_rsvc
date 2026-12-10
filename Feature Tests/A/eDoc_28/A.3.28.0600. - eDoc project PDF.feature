@@ -37,8 +37,8 @@ Feature: Project Settings: The system shall allow project-level enabling or disa
     #VERIFY: Snapshot is stored in File Repository only
     When I click on the link labeled "File Repository"
     And I click on the link labeled "PDF Snapshot Archive"
-    Then I should see "pid13_formParticipantConsent_id1_"
-    Then I should NOT see a file on the External Storage server whose name contains "pid13_formParticipantConsent_id1_"
+    Then I should see "pid13_formParticipant_Consent_id1_"
+    Then I should NOT see a file on the External Storage server whose name contains "pid13_formParticipant_Consent_id1_"
 
   Scenario: A.3.28.0600.300 Enable External Storage for non-e-Consent governed snapshots
     #ACTION: Re-enable setting
@@ -78,7 +78,7 @@ Feature: Project Settings: The system shall allow project-level enabling or disa
     #VERIFY: Snapshot is stored in File Repository
     When I click on the link labeled "File Repository"
     And I click on the link labeled "PDF Snapshot Archive"
-    Then I should see "pid13_formParticipantConsent_id2_"
-    Then I should see a file on the External Storage server whose name contains "pid13_formParticipantConsent_id2_"
+    Then I should see "pid13_formParticipant_Consent_id2_"
+    Then I should see a file on the External Storage server whose name contains "pid13_formParticipant_Consent_id2_"
     And if running via automation, stop sftp server
 #END

@@ -148,9 +148,9 @@ Feature: User Interface: The system shall support the enabling of the e-Consent 
         #Manual: Note that the PID prefix will not likely be 13 in any environments except automated
         Then I should see a table header and rows containing the following values in a table:
           | Name                             | Record | Survey Completed                             |
-          | pid13_formParticipantConsent_id2 | 2      | Participant Consent (Event 1 (Arm 1: Arm 1)) |
+          | pid13_formParticipant_Consent_id2 | 2      | Participant Consent (Event 1 (Arm 1: Arm 1)) |
 
-        Given I click on the link labeled "_formParticipantConsent_id2_"
+        Given I click on the link labeled "_formParticipant_Consent_id2_"
         Then I should see the following values in the last file downloaded
           | PID 13 - LastName   |
           | Participant Consent |

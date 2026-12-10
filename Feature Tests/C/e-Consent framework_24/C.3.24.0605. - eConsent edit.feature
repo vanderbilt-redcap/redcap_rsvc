@@ -174,11 +174,11 @@ Feature: User Interface: The e-Consent framework shall support editing of respon
             | .pdf |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1)) | 2000-01-01             |         | e-Consent |
 
 
-        When I click on the link labeled "pid13_formParticipantConsent_id1"
+        When I click on the link labeled "pid13_formParticipant_Consent_id1"
         Then I should see the following values in the last file downloaded
           | \n2) First Name FirstName\n3) |
 
-        When I click on the link labeled "pid13_formParticipantConsent_id2"
+        When I click on the link labeled "pid13_formParticipant_Consent_id2"
         Then I should see the following values in the last file downloaded
           | \n2) First Name FirstName\n3) |
         #NOTE: Edited version with "NewFirstName" is NOT in the file repository.
