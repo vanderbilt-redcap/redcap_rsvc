@@ -197,7 +197,7 @@ Feature: A.6.4.0500. Control Center: The system shall support the option to limi
 
             Given I click on the link labeled "Add / Edit Records"
             And I select "1" on the dropdown field labeled "select record"
-            And I click the X to delete all data related to the event named "#2"
+            And I click on the link in the column labeled "#2" and the row labeled "Delete all data on event"
             And I click on the button labeled "Delete this instance of this event"
             Then I should see "successfully deleted entire event of data"
             And I should NOT see "(#2)"

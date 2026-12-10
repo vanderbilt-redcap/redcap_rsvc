@@ -167,7 +167,7 @@ Feature: User Interface: The system shall support the ability to identify data a
     And I click on the radio labeled "CSV / Microsoft Excel (raw data)"
     And I click on the button labeled "Export Data"
     Then I should see "Data export was successful!"
-    And I should see "All dates within your data have been DATE SHIFTED to an unknown value between 0 and  364 days."
+    And I should see "The dates in this export have been shifted by an undisclosed number of days (range in days: 0 to 364)."
 
     Given I click on the download icons to receive the files for the "CSV / Microsoft Excel (raw data)" format
     ##VERIFY:

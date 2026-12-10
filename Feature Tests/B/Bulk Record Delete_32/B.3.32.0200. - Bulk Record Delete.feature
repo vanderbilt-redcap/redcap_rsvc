@@ -591,7 +591,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
 
         And I enter "delete" into the input field labeled 'TYPE "DELETE" BELOW'
         And I click on the button labeled "Delete"
-        Then I should see " SUCCESS! Your background deletion request was successfully submitted."
+        Then I should see "Deletion request submitted and will be processed soon"
         And I click on the button labeled "Close"
         Then I should see "Showing 1 to 1 of 1 entries"
         And I should see a table header and rows containing the following values in a table:
@@ -627,7 +627,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
 
         And I enter "delete" into the input field labeled 'TYPE "DELETE" BELOW'
         And I click on the button labeled "Delete"
-        Then I should see " SUCCESS! Your background deletion request was successfully submitted."
+        Then I should see "Deletion request submitted and will be processed soon"
         And I click on the button labeled "Close"
         Then I should see a table header and rows containing the following values in a table:
             | Status      | Deletion Time   | Completion Time          | Uploader     | Records Provided| Records Deleted |Total Deletion Time (minutes)| Errors|

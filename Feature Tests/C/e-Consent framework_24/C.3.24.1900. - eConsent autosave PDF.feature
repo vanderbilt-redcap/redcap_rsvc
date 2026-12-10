@@ -116,12 +116,16 @@ Feature: User Interface: The system shall support the e-Consent Framework to opt
          | Username            | Action                    | List of Data Changes OR Fields             |
          | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field     |
          |                     |                           | field = "participant_file (event_1_arm_1)" |
-         |                     |                           | record = "1"                               |
-         |                     |                           | event = "event_1_arm_1"                    |
-         |                     |                           | instrument = "participant_consent"         |
          | [survey respondent] | e-Consent Certification 1 | e-Consent Certification                    |
          |                     |                           | record = "1"                               |
-         |                     |                           | identifier = "email@test.edu"              |
-         |                     |                           | event = "event_1_arm_1"                    |
          |                     |                           | instrument = "participant_consent"         |
+         |                     |                           | event = "event_1_arm_1"                    |
+
+      # This checks the same lines as above, but checked the second half of them after dated values that we can't currently match in a test
+      Then I should see a table header and rows containing the following values in the logging table:
+         | Username            | Action                    | List of Data Changes OR Fields             |
+         | [survey respondent] | Save PDF Snapshot 1       | record = "1"                               |
+         |                     |                           | instrument = "participant_consent"         |
+         |                     |                           | event = "event_1_arm_1"                    |
+         | [survey respondent] | e-Consent Certification 1 | identifier = "email@test.edu"              |
 #END

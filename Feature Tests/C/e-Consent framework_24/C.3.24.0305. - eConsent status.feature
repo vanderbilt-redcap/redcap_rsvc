@@ -182,12 +182,16 @@ Feature: C.3.24.0305. User Interface: The system shall support the e-Consent Fra
             | Username            | Action                    | List of Data Changes OR Fields Exported                                                           |
             | [survey respondent] | e-Consent Certification 2 | e-Consent Certification            |
             |                     |                           | record = "2"                       |
-            |                     |                           | identifier = "email@test.edu"      |
-            |                     |                           | event = "event_1_arm_1"            |
             |                     |                           | instrument = "participant_consent" |
+            |                     |                           | event = "event_1_arm_1"            |
             | [survey respondent] | e-Consent Certification 1 | e-Consent Certification            |
             |                     |                           | record = "1"                       |
-            |                     |                           | identifier = "email@test.edu"      |
-            |                     |                           | event = "event_1_arm_1"            |
             |                     |                           | instrument = "participant_consent" |
+            |                     |                           | event = "event_1_arm_1"            |
+
+        # This checks the same lines as above, but checks later values after a date value that we can't currently match in tests
+        Then I should see a table header and rows containing the following values in the logging table:
+            | Username            | Action                    | List of Data Changes OR Fields Exported                                                           |
+            | [survey respondent] | e-Consent Certification 2 | identifier = "email@test.edu"      |
+            | [survey respondent] | e-Consent Certification 1 | identifier = "email@test.edu"      |
 #END
