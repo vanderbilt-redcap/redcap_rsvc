@@ -118,11 +118,11 @@ Feature: Project Level:  The system shall allow instrument level data export rig
 
         ##ACTION
         Given I click on the button labeled "Export Data" for the report named "All data (all records and fields)"
-        When I click on the radio labeled "CSV / Microsoft Excel (raw values)"
+        When I click on the radio labeled "CSV / Microsoft Excel (raw data)"
         And I click on the button labeled "Export Data"
         Then I should see "Data export was successful!"
 
-        Given I click on the download icons to receive the files for the "CSV / Microsoft Excel (raw values)" format
+        Given I click on the download icons to receive the files for the "CSV / Microsoft Excel (raw data)" format
         And I click on the button labeled "Close"
 
         ##VERIFY_DE
@@ -150,11 +150,11 @@ Feature: Project Level:  The system shall allow instrument level data export rig
 
         ##ACTION
         Given I click on the button labeled "Export Data" for the report named "All data (all records and fields)"
-        When I click on the radio labeled "CSV / Microsoft Excel (raw values)"
+        When I click on the radio labeled "CSV / Microsoft Excel (raw data)"
         And I click on the button labeled "Export Data"
         Then I should see "Data export was successful!"
 
-        Given I click on the download icons to receive the files for the "CSV / Microsoft Excel (raw values)" format
+        Given I click on the download icons to receive the files for the "CSV / Microsoft Excel (raw data)" format
         And I click on the button labeled "Close"
         ##VERIFY_DE
         #And I open the Excel CSV File
@@ -180,11 +180,11 @@ Feature: Project Level:  The system shall allow instrument level data export rig
 
         ##ACTION
         Given I click on the button labeled "Export Data" for the report named "All data (all records and fields)"
-        When I click on the radio labeled "CSV / Microsoft Excel (raw values)"
+        When I click on the radio labeled "CSV / Microsoft Excel (raw data)"
         And I click on the button labeled "Export Data"
         Then I should see "Data export was successful!"
 
-        Given I click on the download icons to receive the files for the "CSV / Microsoft Excel (raw values)" format
+        Given I click on the download icons to receive the files for the "CSV / Microsoft Excel (raw data)" format
         And I click on the button labeled "Close"
         ##VERIFY_DE
 

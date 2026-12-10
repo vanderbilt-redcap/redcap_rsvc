@@ -42,7 +42,7 @@ Feature: B.3.14.1400. - User Interface: The system shall display the currently s
         And I click on the link labeled "Rename record"
         Then I should see 'Rename record “2”'
 
-        Given I clear field and enter "2.A" into the input field labeled 'Rename record "2"'
+        Given I clear field and enter "2.A" into the input field labeled 'Rename record “2”'
         And I click on the button labeled "Rename record"
         Then I should see "Record ID 2.A was successfully renamed!"
 

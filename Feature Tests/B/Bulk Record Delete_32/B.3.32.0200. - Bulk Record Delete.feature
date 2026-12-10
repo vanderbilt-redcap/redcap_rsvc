@@ -138,7 +138,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         When I click on the radio labeled "Delete entire records"
         And I select "Arm 1: Arm 1" on the dropdown field labeled "Delete records from a specific arm:"
         And I click on the radio labeled "Select records from a list"
-        Then I should see "Step 3: Select records to delete"
+        Then I should see "Step 3: Select the records to delete"
         And I wait for 2 seconds
 
         #Note: We need the space before the digits because REDCap has them in the label
@@ -389,7 +389,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         When I click on the radio labeled "Delete entire records"
         And I select "Arm 2: Arm Two" on the dropdown field labeled "Delete records from a specific arm:"
         And I click on the radio labeled "Select records from a list"
-        Then I should see "Step 3: Select records to delete"
+        Then I should see "Step 3: Select the records to delete"
         And I wait for 2 seconds
 
         #Note: We need the space before the digits because REDCap has them in the label
@@ -580,7 +580,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Bulk Record Delete"
         And I wait for 2 seconds
         And I click on the radio labeled "Select records from a list"
-        Then I should see "Step 3: Select records to delete"
+        Then I should see "Step 3: Select the records to delete"
         And I wait for 2 seconds
 
         #Note: We need the space before the digits because REDCap has them in the label
@@ -616,7 +616,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Bulk Record Delete"
         And I wait for 2 seconds
         And I click on the radio labeled "Select records from a list"
-        Then I should see "Step 3: Select records to delete"
+        Then I should see "Step 3: Select the records to delete"
         And I wait for 2 seconds
 
         #Note: We need the space before the digits because REDCap has them in the label

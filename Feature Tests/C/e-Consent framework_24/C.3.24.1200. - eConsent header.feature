@@ -99,8 +99,12 @@ Feature: User Interface: The system shall support the e-Consent Framework to cre
       |                     |                           | event = "event_1_arm_1"                                                   |
       |                     |                           | instance = "1"                                                            |
       |                     |                           | snapshot_id = "1"                                                         |
-      |                     |                           | snapshot_file = "pid13_formParticipant_Consent_id1_2026-12-10_000417.pdf" |
-      |                     |                           | response_id = "1"                                                         |
+      |                     |                           | snapshot_file = "pid13_formParticipant_Consent_id1_                       |
+
+    # This checks the same line as above, but the second half of the changes, since they come after the dated filename that we can't currently match
+    Then I should see a table header and rows containing the following values in the logging table:
+      | Username            | Action                    | List of Data Changes OR Fields Exported                                   |
+      | [survey respondent] | e-Consent Certification 1 | response_id = "1"                                                         |
       |                     |                           | participant_id = "1"                                                      |
       |                     |                           | consent_form_version = ""                                                 |
       |                     |                           | consent_form_language = ""                                                |

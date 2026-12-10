@@ -66,7 +66,7 @@ Feature: A.2.33.2400.: The system shall support batch IDs for ACG alerts.---Aler
         And I click on the button labeled "Send Alerts"
         Then I should see "Previous alert detected"
         And I should see "An alert was sent to all selected users within the last 14 days"
-        And I should see "Would you like to resend the alert to all users?"
+        And I should see "Send the alert to all selected users again?"
         And I click on the button labeled "Send to all"
         And I click on the button labeled "Ok"
 
