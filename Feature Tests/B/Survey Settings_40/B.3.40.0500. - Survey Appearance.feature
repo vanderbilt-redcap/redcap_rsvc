@@ -83,7 +83,8 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I verify that the survey is displayed according to the "Standard radios and checkboxes" value of the "Use enhanced radio buttons and checkboxes?" setting
         And I verify that the survey is displayed according to the "Large" value of the "Size of survey text" setting
         And I verify that the survey is displayed according to the "Open Sans" value of the "Font of survey text" setting
-        And I verify that the survey is displayed according to the "Default" value of the "Survey theme" setting
+        # Verify Default theme background color
+        And I verify that the "background-color" css property of the "body" element has a value of "rgb(51, 51, 51)"
 
     Scenario: B.3.40.0500.300 Display a configured survey width
         Given I login to REDCap with the user "Test_User1"
@@ -192,7 +193,8 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I locate the bubble for the "Data Types" instrument on event "Event 1" for record ID "1" and click on the bubble
         And I click on the button labeled "Survey options"
         And I click on the survey option label containing "Open survey" label
-        And I verify that the survey is displayed according to the "Blue Skies" value of the "Survey theme" setting
+        # Verify Blue Skies theme background color
+        And I verify that the "background-color" css property of the "body" element has a value of "rgb(207, 226, 243)"
 
     Scenario: B.3.40.0500.900 Combine a theme, custom CSS, and enhanced choices
         Given I login to REDCap with the user "Test_User1"
@@ -203,15 +205,17 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I select "Blue Skies" on the dropdown field labeled "Survey theme"
         And I select "Enhanced radios and checkboxes" on the dropdown field labeled "Use enhanced radio buttons and checkboxes?"
         And I select "80% width of page" on the dropdown field labeled "Width of survey on page"
-        And I enter "body { background-color: rgb(18, 52, 86) !important; }" into the textarea field labeled "Custom CSS"
+        And I enter "body { background-color: rgb(18, 52, 86); }" into the textarea field labeled "Custom CSS"
         And I click on the button labeled "Save Changes"
         Then I should see "Your survey settings were successfully saved!"
         When I click on the link labeled "Record Status Dashboard"
         And I locate the bubble for the "Data Types" instrument on event "Event 1" for record ID "1" and click on the bubble
         And I click on the button labeled "Survey options"
         And I click on the survey option label containing "Open survey" label
-        Then I should see the "Blue Skies" theme
-        And I should see a dark blue background.
-        And I should see enhanced field choices.
+        # Verify Blue Skies theme text color
+        Then I verify that the "color" css property of the "#surveyinstructions" element has a value of "rgb(11, 83, 148)"
+        # Verify background color specified via Custom CSS
+        And I verify that the "background-color" css property of the "body" element has a value of "rgb(18, 52, 86)"
+        Then I verify that the survey is displayed according to the "Enhanced radios and checkboxes" value of the "Use enhanced radio buttons and checkboxes?" setting
         
    #END
