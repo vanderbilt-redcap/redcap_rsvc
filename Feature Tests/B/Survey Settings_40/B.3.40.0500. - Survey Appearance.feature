@@ -79,10 +79,11 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I locate the bubble for the "Data Types" instrument on event "Event 1" for record ID "1" and click on the bubble
         And I click on the button labeled "Survey options"
         And I click on the survey option label containing "Open survey" label
-        Then the survey is displayed with the default fixed width and default theme on a desktop viewport
-        And I should see "Standard radios and checkboxes" choices
-        And I should see the survey text in large size with Open Sans font
-        And I should see the survey theme as "Default"
+        Then I verify that the survey is displayed according to the "Fixed width (default)" value of the "Width of survey on page" setting 
+        And I verify that the survey is displayed according to the "Standard radios and checkboxes" value of the "Use enhanced radio buttons and checkboxes?" setting
+        And I verify that the survey is displayed according to the "Large" value of the "Size of survey text" setting
+        And I verify that the survey is displayed according to the "Open Sans" value of the "Font of survey text" setting
+        And I verify that the survey is displayed according to the "Default" value of the "Survey theme" setting
 
     Scenario: B.3.40.0500.300 Display a configured survey width
         Given I login to REDCap with the user "Test_User1"
@@ -97,7 +98,7 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I locate the bubble for the "Data Types" instrument on event "Event 1" for record ID "1" and click on the bubble
         And I click on the button labeled "Survey options"
         And I click on the survey option label containing "Open survey" label
-        Then the survey page container should have a maximum width of 60% of the page on a desktop viewport
+        Then I verify that the survey is displayed according to the "60% width of page" value of the "Width of survey on page" setting 
 
     Scenario: B.3.40.0500.400 Display a logo and toggle the survey title
         Given I return to the REDCap page I opened the survey from
@@ -115,7 +116,7 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I click on the button labeled "Survey options"
         And I click on the survey option label containing "Open survey" label
         Then I should see "Appearance Test Survey"
-        And I should see the uploaded logo
+        And I verify that the logo I just uploaded is displayed
 
         When I return to the REDCap page I opened the survey from
         And I click on the link labeled "Designer"
@@ -128,7 +129,7 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I click on the button labeled "Survey options"
         And I click on the survey option label containing "Open survey" label
         Then I should NOT see "Appearance Test Survey"
-        And I should see the uploaded logo
+        And I verify that the logo I just uploaded is displayed
     
     Scenario: B.3.40.0500.500 Use enhanced survey choice controls
         Given I login to REDCap with the user "Test_User1"
@@ -143,7 +144,7 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I locate the bubble for the "Data Types" instrument on event "Event 1" for record ID "1" and click on the bubble
         And I click on the button labeled "Survey options"
         And I click on the survey option label containing "Open survey" label
-        Then I should see enhanced field choices.
+        Then I verify that the survey is displayed according to the "Enhanced radios and checkboxes" value of the "Use enhanced radio buttons and checkboxes?" setting
 
     Scenario: B.3.40.0500.600 Display configured survey typography
         Given I login to REDCap with the user "Test_User1"
@@ -159,7 +160,8 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I locate the bubble for the "Data Types" instrument on event "Event 1" for record ID "1" and click on the bubble
         And I click on the button labeled "Survey options"
         And I click on the survey option label containing "Open survey" label
-        Then the survey question text should use the "Very large" size and the "Arial" font
+        And I verify that the survey is displayed according to the "Very large" value of the "Size of survey text" setting
+        And I verify that the survey is displayed according to the "Arial" value of the "Font of survey text" setting
 
     Scenario: B.3.40.0500.700 Apply custom CSS to the survey
         Given I login to REDCap with the user "Test_User1"
@@ -190,7 +192,7 @@ Functional Design Description: REDCap allows users to configure survey width, lo
         And I locate the bubble for the "Data Types" instrument on event "Event 1" for record ID "1" and click on the bubble
         And I click on the button labeled "Survey options"
         And I click on the survey option label containing "Open survey" label
-        Then I should see the "Blue Skies" theme
+        And I verify that the survey is displayed according to the "Blue Skies" value of the "Survey theme" setting
 
     Scenario: B.3.40.0500.900 Combine a theme, custom CSS, and enhanced choices
         Given I login to REDCap with the user "Test_User1"
