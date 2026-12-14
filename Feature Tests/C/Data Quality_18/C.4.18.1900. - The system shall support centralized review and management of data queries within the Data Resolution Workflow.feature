@@ -9,7 +9,7 @@ Feature: User Interface: The system shall support centralized review and managem
         Given I login to REDCap with the user "Test_Admin"
         And I create a new project named "C.4.18.1900" by clicking on "New Project" in the menu bar, selecting "Practice / Just for fun" from the dropdown, choosing file "Project418.xml", and clicking the "Create Project" button
 
-        When I click on the button labeled "Additional customizations"
+        When I click on the button labeled "Additional Customizations"
         And I select "Data Resolution Workflow" on the dropdown field labeled "Enable the Field Comment Log or Data Resolution Workflow"
         And I click on the button labeled "Save"
         And I click on the button labeled "Close"

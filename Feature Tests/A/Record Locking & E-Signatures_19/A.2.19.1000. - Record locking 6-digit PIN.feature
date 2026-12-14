@@ -25,7 +25,7 @@ Feature: A.2.19.1000 PIN usage instead of password
     #Verify project-level options are still visible
         When I click on the link labeled "My Projects"
         And I click on the link labeled "A.2.19.1000"
-        When I click on the button labeled "Additional customizations"
+        When I click on the button labeled "Additional Customizations"
         Then I should see "Enable 'File Upload' field enhancement: Password verification & automatic external file storage"
         When I check the checkbox labeled "Enable 'File Upload' field enhancement: Password verification & automatic external file storage"
         And I click on the button labeled "Save" 

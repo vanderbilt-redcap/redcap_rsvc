@@ -71,7 +71,7 @@ Feature: A.3.28.1200. Control Center: The system shall support Record-level Lock
     And I check the checkbox in the column labeled "Also display E-signature option on instrument?" and the row labeled "Text Validation"
 #SETUP ADDITIONAL CUSTOMIZATIONS 
     When I click on the link labeled "Setup"
-    When I click on the button labeled "Additional customizations"
+    When I click on the button labeled "Additional Customizations"
     And I check the checkbox labeled "Enable the Record-level Locking Enhancement: PDF confirmation & automatic external file storage?"
 #M for testing for Part 11 this must be enabled 
     And I check the checkbox labeled "Require a 'reason' when making changes to existing records?"

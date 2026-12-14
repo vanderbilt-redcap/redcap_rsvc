@@ -10,7 +10,7 @@ Feature: C.4.18.1600.	User Interface: The system shall support configurable user
                 And I create a new project named "C.4.18.1600." by clicking on "New Project" in the menu bar, selecting "Practice / Just for fun" from the dropdown, choosing file "Project_1.xml", and clicking the "Create Project" button
 
         #SETUP Enable the Data Resolution Workflow for this project
-                And I click on the button labeled "Additional customizations"
+                And I click on the button labeled "Additional Customizations"
                 And I select "Data Resolution Workflow" on the dropdown field labeled "Enable the Field Comment Log or Data Resolution Workflow"
                 And I click on the button labeled "Save"
                 Then I should see "The Data Resolution Workflow has now been enabled!"
