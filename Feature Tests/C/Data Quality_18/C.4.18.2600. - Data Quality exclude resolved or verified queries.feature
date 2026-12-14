@@ -7,7 +7,7 @@ Feature: User Interface: The system shall support configuration options to exclu
     Scenario: C.4.18.2600.100 Hide and restore closed and verified queries in Data Quality results
         Given I login to REDCap with the user "Test_Admin"
         And I create a new project named "C.4.18.2600.100" by clicking on "New Project" in the menu bar, selecting "Practice / Just for fun" from the dropdown, choosing file "Project418.xml", and clicking the "Create Project" button
-        When I click on the button labeled "Additional customizations"
+        When I click on the button labeled "Additional Customizations"
         And I select "Data Resolution Workflow" on the dropdown field labeled "Enable the Field Comment Log or Data Resolution Workflow"
         And I uncheck the checkbox labeled "Hide closed/verified data queries from Data Quality results (for Data Resolution Workflow only)"
         And I click on the button labeled "Save"
@@ -76,7 +76,7 @@ Feature: User Interface: The system shall support configuration options to exclu
 
         # Enable the setting and verify only the closed and verified results are hidden.
         When I click on the link labeled "Setup"
-        And I click on the button labeled "Additional customizations"
+        And I click on the button labeled "Additional Customizations"
         And I check the checkbox labeled "Hide closed/verified data queries from Data Quality results (for Data Resolution Workflow only)"
         And I click on the button labeled "Save"
         Then I should see "Success! Your changes have been saved"
@@ -99,7 +99,7 @@ Feature: User Interface: The system shall support configuration options to exclu
 
         # Disabling the setting restores the closed and verified discrepancies.
         When I click on the link labeled "Setup"
-        And I click on the button labeled "Additional customizations"
+        And I click on the button labeled "Additional Customizations"
         And I uncheck the checkbox labeled "Hide closed/verified data queries from Data Quality results (for Data Resolution Workflow only)"
         And I click on the button labeled "Save"
         Then I should see "Success! Your changes have been saved"

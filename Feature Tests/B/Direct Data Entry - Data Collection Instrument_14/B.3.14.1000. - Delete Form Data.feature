@@ -63,7 +63,7 @@ Feature: B.3.14.1000. The system shall allow users to delete all data on the cur
 
   Scenario: B.3.14.1000.200 Require a 'reason' when making changes to existing records?
     When I click on the link labeled "Setup"
-    And I click on the button labeled "Additional customizations"
+    And I click on the button labeled "Additional Customizations"
     And I check the checkbox labeled "Require a 'reason' when making changes to existing records?"
     And I click on the button labeled "Save"
     Then I should see "Success! Your changes have been saved."
