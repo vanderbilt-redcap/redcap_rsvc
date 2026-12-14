@@ -316,16 +316,32 @@ Feature: User Interface: The system shall support the e-Consent Framework for re
     When I click on the link labeled "Logging"
     Then I should see a table header and rows containing the following values in the logging table:
       | Username            | Action                    | List of Data Changes OR Fields Exported                                                                                                                                            |
-      | [survey respondent] | Save PDF Snapshot 2       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_2)" record = "2" event = "event_1_arm_2" instrument = "participant_consent" instance = "2"           |
-      | [survey respondent] | e-Consent Certification 2 | e-Consent Certification record = "2" identifier = "email@test.edu" consent_form_version = "1.0" event = "event_1_arm_2" instrument = "participant_consent" instance = "2"          |
-      | [survey respondent] | Save PDF Snapshot 2       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_2)" record = "2" event = "event_1_arm_2" instrument = "participant_consent" instance = "1"           |
-      | [survey respondent] | e-Consent Certification 2 | e-Consent Certification record = "2" identifier = "email@test.edu" consent_form_version = "1.0" event = "event_1_arm_2" instrument = "participant_consent" instance = "1"         |
-      | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_three_arm_1)" record = "1" event = "event_three_arm_1" instrument = "participant_consent" instance = "2" |
-      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" consent_form_version = "1.0" event = "event_three_arm_1" instrument = "participant_consent" instance = "2"      |
-      | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_three_arm_1)" record = "1" event = "event_three_arm_1" instrument = "participant_consent" instance = "1" |
-      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" consent_form_version = "1.0" event = "event_three_arm_1" instrument = "participant_consent" instance = "1"      |
-      | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_1)" record = "1" event = "event_1_arm_1" instrument = "participant_consent" instance = "2"          |
-      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" consent_form_version = "1.0" event = "event_1_arm_1" instrument = "participant_consent" instance = "2"          |
-      | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_1)" record = "1" event = "event_1_arm_1" instrument = "participant_consent" instance = "1"         |
-      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" consent_form_version = "1.0" event = "event_1_arm_1" instrument = "participant_consent" instance = "1"          |
+      | [survey respondent] | Save PDF Snapshot 2       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_2)"           |
+      | [survey respondent] | e-Consent Certification 2 | e-Consent Certification record = "2" instrument = "participant_consent" event = "event_1_arm_2"  instance = "2"          |
+      | [survey respondent] | Save PDF Snapshot 2       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_2)"           |
+      | [survey respondent] | e-Consent Certification 2 | e-Consent Certification record = "2" instrument = "participant_consent" event = "event_1_arm_2" instance = "1"         |
+      | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_three_arm_1)"  |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent"event = "event_three_arm_1" instance = "2"      |
+      | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_three_arm_1)"  |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent" event = "event_three_arm_1" instance = "1"      |
+      | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_1)"         |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent" event = "event_1_arm_1" instance = "2"          |
+      | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_1)"        |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent" event = "event_1_arm_1" instance = "1"          |
+    
+    # Verifies the second half of some of same rows as above (because there are variables in the middle we can't match in automation)
+    Then I should see a table header and rows containing the following values in the logging table:
+      | Username            | Action                    | List of Data Changes OR Fields Exported                                                                                                                                            |
+      | [survey respondent] | Save PDF Snapshot 2       | record = "2" event = "event_1_arm_2" instrument = "participant_consent" instance = "2"           |
+      | [survey respondent] | e-Consent Certification 2 | e-Consent Certification record = "2" instrument = "participant_consent" event = "event_1_arm_2"  instance = "2"          |
+      | [survey respondent] | Save PDF Snapshot 2       | record = "2" event = "event_1_arm_2" instrument = "participant_consent" instance = "1"           |
+      | [survey respondent] | e-Consent Certification 2 | e-Consent Certification record = "2" instrument = "participant_consent" event = "event_1_arm_2" instance = "1"         |
+      | [survey respondent] | Save PDF Snapshot 1       | record = "1" event = "event_three_arm_1" instrument = "participant_consent" instance = "2" |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent"event = "event_three_arm_1" instance = "2"      |
+      | [survey respondent] | Save PDF Snapshot 1       | record = "1" event = "event_three_arm_1" instrument = "participant_consent" instance = "1" |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent" event = "event_three_arm_1" instance = "1"      |
+      | [survey respondent] | Save PDF Snapshot 1       | record = "1" event = "event_1_arm_1" instrument = "participant_consent" instance = "2"          |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent" event = "event_1_arm_1" instance = "2"          |
+      | [survey respondent] | Save PDF Snapshot 1       | record = "1" event = "event_1_arm_1" instrument = "participant_consent" instance = "1"         |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent" event = "event_1_arm_1" instance = "1"          |
 #END
