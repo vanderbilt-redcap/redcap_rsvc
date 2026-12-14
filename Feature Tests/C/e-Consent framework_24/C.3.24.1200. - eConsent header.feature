@@ -26,7 +26,9 @@ Feature: User Interface: The system shall support the e-Consent Framework to cre
     And I select "dob" on the dropdown field labeled "Date of birth field"
 
   Scenario:
-    When I enter "PID [project-id] - [last_name]" into the input field labeled "Custom label for PDF header"
+    And I click on the field labeled "Custom label for PDF header"
+    And I enter "PID [project-id] - [last_name]" into the textarea field labeled "Edit"
+    And I click on the button labeled "Update & Close Editor"
     And I click on the button labeled "Save settings"
     Then I should see a table header and rows containing the following values in a table:
       | e-Consent active? | Survey                                      | Location(s) to save the signed consent snapshot    | Custom tag/category | Notes |

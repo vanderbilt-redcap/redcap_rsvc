@@ -41,7 +41,9 @@ Feature: User Interface: The system shall support the e-Consent Framework to cus
 
     When I check the checkbox labeled "Allow e-Consent responses to be edited by users?"
     And I enter "Coordinator" into the input field labeled "Custom tag/category for PDF footer:"
-    And I enter "PID [project-id] - [last_name]" into the input field labeled "Custom label for PDF header"
+    And I click on the field labeled "Custom label for PDF header"
+    And I enter "PID [project-id] - [last_name]" into the textarea field labeled "Edit"
+    And I click on the button labeled "Update & Close Editor"
     And I select 'coo_sign1 "Coordinator\'s Signature"' in the dropdown field labeled "Signature field #1"
     And I check the checkbox labeled "Save to specified field"
     And I select "coo_sign" in the dropdown field labeled "Save to specified field:"
