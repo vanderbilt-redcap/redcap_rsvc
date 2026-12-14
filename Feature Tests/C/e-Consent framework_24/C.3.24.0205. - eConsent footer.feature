@@ -32,7 +32,9 @@ Feature: User Interface: The system shall support the e-Consent Framework abilit
         And I select "dob" in the dropdown field labeled "Date of birth field:"
         And I select "Event 1 (Arm 1: Arm 1)" in the dropdown field labeled "Date of birth field:"
         And I enter "Participant" into the input field labeled "Custom tag/category for PDF footer:"
-        And I enter "PID [project-id] - [last_name]" into the input field labeled "Custom label for PDF header"
+        And I click on the field labeled "Custom label for PDF header"
+        And I enter "PID [project-id] - [last_name]" into the textarea field labeled "Edit"
+        And I click on the button labeled "Update & Close Editor"
         And I select 'part_sign "Participant signature field"' in the dropdown field labeled "Signature field #1"
         And I check the checkbox labeled "Save to specified field"
         And I select "participant_file" in the dropdown field labeled "Save to specified field:"
@@ -65,7 +67,9 @@ Feature: User Interface: The system shall support the e-Consent Framework abilit
 
         When I check the checkbox labeled "Allow e-Consent responses to be edited by users?"
         And I enter "Coordinator" into the input field labeled "Custom tag/category for PDF footer:"
-        And I enter "PID [project-id] - [last_name]" into the input field labeled "Custom label for PDF header"
+        And I click on the field labeled "Custom label for PDF header"
+        And I enter "PID [project-id] - [last_name]" into the textarea field labeled "Edit"
+        And I click on the button labeled "Update & Close Editor"
         And I select 'coo_sign1 "Coordinator\'s Signature"' in the dropdown field labeled "Signature field #1"
         And I check the checkbox labeled "Save to specified field"
         And I select "coo_sign" in the dropdown field labeled "Save to specified field:"
@@ -87,7 +91,7 @@ Feature: User Interface: The system shall support the e-Consent Framework abilit
         And I enter "Combine PDF file" into the input field labeled "Name of trigger"
         And I click on "" in the textarea field labeled "When the following logic becomes true"
         And I wait for 1 second
-        And I clear field and enter "[participant_consent_complete]='2' and [coordinator_signature_complete]='2'" into the textarea field labeled "Logic Editor"
+        And I clear field and enter "[participant_consent_complete]='2' and [coordinator_signature_complete]='2'" into the textarea field labeled "Edit"
         And I click on the button labeled "Update & Close Editor"
         And I check the checkbox labeled "Save to File Repository"
         And I check the checkbox labeled "Save to specified field"
@@ -187,7 +191,7 @@ Feature: User Interface: The system shall support the e-Consent Framework abilit
           | Participant Consent |
           | FirstName LastName, 2000-01-01, Version: 1.0, Participant |
 
-        When I click on the second link labeled "pid13_formCoordinatorSignature_id1_"
+        When I click on the link labeled "pid13_formCoordinator_Signature_id1_"
         And I wait for 1 second
         Then I should see the following values in the last file downloaded
           | PID 13 - LastName   |
@@ -211,8 +215,17 @@ Feature: User Interface: The system shall support the e-Consent Framework abilit
             | Username            | Action                    | List of Data Changes OR Fields Exported                                                                                                                    |
             | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "combo_file (event_1_arm_1)" record = "1" event = "event_1_arm_1" instrument = "coordinator_signature"      |
             | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Repository record = "1" event = "event_1_arm_1" instrument = "coordinator_signature"                                             |
-            | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "coo_sign (event_1_arm_1)" record = "1" event = "event_1_arm_1" instrument = "coordinator_signature"        |
-            | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" event = "event_1_arm_1" instrument = "coordinator_signature"                            |
-            | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_1)" record = "1" event = "event_1_arm_1" instrument = "participant_consent"  |
+            | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "coo_sign (event_1_arm_1)"                                                                                  |
+            | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "coordinator_signature" event = "event_1_arm_1"                                                          |
+            | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_1)"                                                                          |
             | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" consent_form_version = "1.0" event = "event_1_arm_1" instrument = "participant_consent" |
+
+        # Verify the second half of some of the same rows as above, since they contain values in the middle that can't currently be matched in automation
+        Then I should see a table header and rows containing the following values in the logging table:
+            | Username            | Action                    | List of Data Changes OR Fields Exported                                                                                                                    |
+            | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "combo_file (event_1_arm_1)" record = "1" event = "event_1_arm_1" instrument = "coordinator_signature"      |
+            | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Repository record = "1" event = "event_1_arm_1" instrument = "coordinator_signature"                                             |
+            | [survey respondent] | Save PDF Snapshot 1       | record = "1" event = "event_1_arm_1" instrument = "coordinator_signature"                                                                                  |
+            | [survey respondent] | e-Consent Certification 1 | identifier = "email@test.edu"                                                                                                                              |
+            | [survey respondent] | Save PDF Snapshot 1       | record = "1" instrument = "participant_consent" event = "event_1_arm_1"                                                                                    |
 #END
