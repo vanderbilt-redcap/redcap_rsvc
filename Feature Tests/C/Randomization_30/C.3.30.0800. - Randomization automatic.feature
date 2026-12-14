@@ -79,7 +79,7 @@ Feature: User Interface: The system shall ensure users with Randomization Setup 
     And I select "Demographics" on the dropdown field labeled "Instrument" on the tooltip
     And I click on "" in the textarea field labeled "Trigger logic"
     And I wait for 2 seconds
-    And I enter "[fname]<>'' and [lname]<>''" into the textarea field labeled "Logic Editor"
+    And I enter "[fname]<>'' and [lname]<>''" into the textarea field labeled "Edit"
     And I click on the button labeled "Update & Close Editor"
     And I click on the button labeled "Save trigger option"
 
@@ -121,7 +121,7 @@ Feature: User Interface: The system shall ensure users with Randomization Setup 
     And I select "Survey" on the dropdown field labeled "Instrument" on the tooltip
     And I click on "" in the textarea field labeled "Trigger logic"
     And I wait for 2 seconds
-    And I enter "[survey_complete]='2'" into the textarea field labeled "Logic Editor"
+    And I enter "[survey_complete]='2'" into the textarea field labeled "Edit"
     And I click on the button labeled "Update & Close Editor"
     And I click on the button labeled "Save trigger option"
     And I click on the link labeled "Home"
@@ -218,7 +218,7 @@ Feature: User Interface: The system shall ensure users with Randomization Setup 
     And I select "Demographics" on the dropdown field labeled "Instrument" on the tooltip
     And I click on "" in the textarea field labeled "Trigger logic"
     And I wait for 2 seconds
-    And I clear field and enter "[demographics_complete]='2'" into the textarea field labeled "Logic Editor"
+    And I clear field and enter "[demographics_complete]='2'" into the textarea field labeled "Edit"
     And I click on the button labeled "Update & Close Editor"
     And I click on the button labeled "Save trigger option"
     And I logout

@@ -21,7 +21,7 @@ Feature: User Interface: The system shall support the ability to run custom data
         When I enter "Integer" into the textarea field labeled "Enter descriptive name for new rule"
         And I click on "" in the textarea field labeled "Enter logic for new rule"
         And I wait for 1 second
-        And I clear field and enter "[integer]<>'1999'" in the textarea field labeled "Logic Editor"
+        And I clear field and enter "[integer]<>'1999'" in the textarea field labeled "Edit"
         And I click on the button labeled "Update & Close Editor"
         And I check the checkbox labeled "Execute in real time on data entry forms"
         And I click on the button labeled "Add"
