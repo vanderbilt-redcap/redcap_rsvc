@@ -116,8 +116,8 @@ Test Scenarios: Enable and disable respondent PDF downloads; verify download ava
         When I click on the link labeled "Designer"
         And I click on the link labeled "Data Types"
         And I click on the Edit image for the field named "Name"
-        And I clear field and enter "@HIDDEN-PDF" in the textarea field labeled "Action Tags"
-        And I wait for 2 seconds
+        And I click on the textarea labeled "Action Tags"
+        And I enter "@HIDDEN-PDF" in the textarea field labeled "Edit"
         And I click on the button labeled "Update & Close Editor"
         And I click on the button labeled "Save"
         Then I should see "@HIDDEN-PDF"

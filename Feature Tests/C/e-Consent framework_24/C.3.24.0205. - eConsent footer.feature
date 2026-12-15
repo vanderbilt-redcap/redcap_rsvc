@@ -218,7 +218,7 @@ Feature: User Interface: The system shall support the e-Consent Framework abilit
             | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "coo_sign (event_1_arm_1)"                                                                                  |
             | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "coordinator_signature" event = "event_1_arm_1"                                                          |
             | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_1)"                                                                          |
-            | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" consent_form_version = "1.0" event = "event_1_arm_1" instrument = "participant_consent" |
+            | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent" event = "event_1_arm_1" |
 
         # Verify the second half of some of the same rows as above, since they contain values in the middle that can't currently be matched in automation
         Then I should see a table header and rows containing the following values in the logging table:
@@ -228,4 +228,5 @@ Feature: User Interface: The system shall support the e-Consent Framework abilit
             | [survey respondent] | Save PDF Snapshot 1       | record = "1" event = "event_1_arm_1" instrument = "coordinator_signature"                                                                                  |
             | [survey respondent] | e-Consent Certification 1 | identifier = "email@test.edu"                                                                                                                              |
             | [survey respondent] | Save PDF Snapshot 1       | record = "1" instrument = "participant_consent" event = "event_1_arm_1"                                                                                    |
+            | [survey respondent] | e-Consent Certification 1 | consent_form_version = "1.0" consent_form_language = "" consent_form_data_access_group = "" identifier = "email@test.edu" |
 #END
