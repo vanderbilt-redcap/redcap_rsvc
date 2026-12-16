@@ -62,7 +62,9 @@ Feature: User Interface: The system shall provide the ability to configure and d
         And I should see "Custom Record Label:"
 
         When I check the checkbox labeled "Set a Custom Record Label"
-        And I enter "[name]" into the input field labeled "Custom Record Label:"
+        And I click on the field labeled "Custom Record Label:"
+        And I enter "[name]" into the textarea field labeled "Edit"
+        And I click on the button labeled "Update & Close Editor"
         And I click on the button labeled "Save"
         Then I should see "Success! Your changes have been saved."
 
@@ -83,8 +85,9 @@ Feature: User Interface: The system shall provide the ability to configure and d
         #FUNCTIONAL_REQUIREMENT: Modify the Custom Record Label to pipe a different field combined with static text
         When I click on the link labeled "Setup"
         And I click on the button labeled "Additional Customizations"
-        And I clear the field labeled "Custom Record Label:"
-        And I enter "Cohort A - [email]" into the input field labeled "Custom Record Label:"
+        And I click on the field labeled "Custom Record Label:"
+        And I enter "Cohort A - [email]" into the textarea field labeled "Edit"
+        And I click on the button labeled "Update & Close Editor"
         And I click on the button labeled "Save"
         Then I should see "Success! Your changes have been saved."
 
