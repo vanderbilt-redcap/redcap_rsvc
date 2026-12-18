@@ -24,7 +24,7 @@ Feature: User Interface: The system shall support the e-Consent Framework to opt
       Then I should see "Enable e-Consent"
       And I should see "Primary settings"
 
-      When I check the checkbox labeled "Allow e-Consent responses to be edited by users?"
+      When I check the checkbox labeled "Allow completed e-Consent responses to be edited by users?"
       And I select "first_name" in the dropdown field labeled "First name field:"
       And I select "Event 1 (Arm 1: Arm 1)" in the dropdown field labeled "First name field:"
       And I select "last_name" in the dropdown field labeled "Last name field:"

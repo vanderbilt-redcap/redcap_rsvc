@@ -25,7 +25,7 @@ Feature: C.3.24.0305. User Interface: The system shall support the e-Consent Fra
         Then I should see "Enable e-Consent"
         And I should see "Primary settings"
 
-        When I check the checkbox labeled "Allow e-Consent responses to be edited by users?"
+        When I check the checkbox labeled "Allow completed e-Consent responses to be edited by users?"
         And I select 'part_sign "Participant signature field"' in the dropdown field labeled "Signature field #1"
         And I check the checkbox labeled "Save to specified field"
         And I select "participant_file" in the dropdown field labeled "Save to specified field:"
