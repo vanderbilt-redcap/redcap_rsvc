@@ -118,13 +118,13 @@ As a REDCap administrator
       | FirstName LastNameAzure, 2000-01-01, Version: 1.0, Participant |
 
   Scenario: A.3.28.0100.0300 – Configure Amazon S3 Storage
-# Requires AWS access key, secret key, bucket name, and region. # Site must verify file appearance in the configured S3 bucket. 
+# Requires S3 access key, secret key, bucket name, and region. # Site must verify file appearance in the configured S3 bucket. 
     Given I click on the link labeled "Control Center"
     And I click on the link labeled "File Upload Settings"
     And I select "Amazon S3" on the dropdown field labeled "STORAGE LOCATION OF UPLOADED FILES"
     #Manual: These settings will only work for automation.  Manual testing will require an account specified to your site.
-    And I enter "minioadmin" into the input field labeled "AWS Access Key"
-    And I enter "minioadmin" into the input field labeled "AWS Secret Key"
+    And I enter "minioadmin" into the input field labeled "S3 Access Key"
+    And I enter "minioadmin" into the input field labeled "S3 Secret Key"
     And I enter "mybucket" into the input field labeled "Bucket"
     And I enter "http://minio.local:9000" into the input field labeled "S3 Custom Endpoint"
     And I click on the button labeled "Save Changes"
