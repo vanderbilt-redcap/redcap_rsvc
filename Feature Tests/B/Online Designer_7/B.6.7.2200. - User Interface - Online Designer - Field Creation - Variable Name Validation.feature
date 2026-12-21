@@ -88,6 +88,7 @@ Feature: B.6.7.2200.: User Interface - Online Designer - Field Creation - Variab
         And I enter "Unique field" into the Field Label of the open "Add New Field" dialog box
         And I enter "duplicate_name" into the input field labeled "Variable Name"
         And I click on the button labeled "Save"
+        Then I should see a field named "Unique field"
         And I click on the button labeled "Add Field"
         And I select "Text Box (Short Text, Number, Date/Time, ...)" on the dropdown field labeled "Field Type:"
         And I enter "Duplicate field" into the Field Label of the open "Add New Field" dialog box
