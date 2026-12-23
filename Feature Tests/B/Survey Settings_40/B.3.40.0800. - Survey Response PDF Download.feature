@@ -38,7 +38,8 @@ Test Scenarios: Enable and disable respondent PDF downloads; verify download ava
         Then I should see "Thank you for taking the survey."
         #Download the PDF of the completed survey response
         When I click on the button labeled "Download"
-        Then I should see a downloaded file named "DataTypes_B3400800100_yyy-mm-dd.xxx.pdf"
+        Then I should see the following values in the last file downloaded
+            | Download enabled |
         And I return to the REDCap page I opened the survey from
         And I click on the link labeled "REDCap"
         Then I should see "New Project"
@@ -99,8 +100,8 @@ Test Scenarios: Enable and disable respondent PDF downloads; verify download ava
         #VERIFY: Download the PDF of the completed survey response and ensure it includes the completed survey's question and response
         #Download the PDF of the completed survey response
         When I click on the button labeled "Download"
-        Then I should see a downloaded file named "DataTypes_B3400800100_yyy-mm-dd.pdf"
-        And I should see "X"  in the downloaded file
+        Then I should see the following values in the last file downloaded
+            | PDF included response |
         And I return to the REDCap page I opened the survey from
         And I click on the link labeled "REDCap"
         Then I should see "New Project"
@@ -141,8 +142,10 @@ Test Scenarios: Enable and disable respondent PDF downloads; verify download ava
         #VERIFY: Download the PDF of the completed survey response and ensure it includes the completed survey's question and response
         #Download the PDF of the completed survey response
         When I click on the button labeled "Download"
-        Then I should see a downloaded file named "DataTypes_B3400800100_yyy-mm-dd.pdf"
-        And I should NOT see "X" in the downloaded file
+        Then I should see the following values in the last file downloaded
+            | Visible in PDF |
+        And I should NOT see the following values in the last file downloaded
+            | Hidden from PDF |
         And I return to the REDCap page I opened the survey from
         And I click on the link labeled "REDCap"
         Then I should see "New Project"
