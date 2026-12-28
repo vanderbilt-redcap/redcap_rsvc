@@ -78,7 +78,8 @@ Feature: B.6.7.2200.: User Interface - Online Designer - Field Creation - Variab
 
         #VERIFY
         And I should NOT see "Field Name: field-name$"
-        Then I should see "Field Name: fieldname"
+        Then I should see "Field Name: field_name"
+
     # NOTE: REDCap silently auto-corrects the variable name instead of showing a validation warning. This scenario documents the desired behavior.
 
      Scenario: Duplicate names remain blocked

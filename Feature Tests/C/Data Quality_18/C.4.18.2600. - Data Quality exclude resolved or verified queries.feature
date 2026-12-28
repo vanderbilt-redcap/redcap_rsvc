@@ -20,6 +20,7 @@ Feature: User Interface: The system shall support configuration options to exclu
         And I should see "integer = 1111111111"
         And I should see "number_1_comma = 22222222.0"
         And I should see "number_1_period = 4.2"
+        And I should see "number = 10.000"
 
         # Close a query without changing the discrepant value.
         When I click on the button labeled "0 comments" in the row labeled "integer = 1111111111"
@@ -35,15 +36,16 @@ Feature: User Interface: The system shall support configuration options to exclu
         And I click on the button labeled "Close the query"
         Then I should see "Saved!"
 
-
         # Verify a second discrepancy and leave a third query open.
-        When I click on the link labeled "Data Quality"
+        When I click on the button labeled "Close"
+        And I click on the link labeled "Data Quality"
         And I click on the button labeled "All"
         And I click on the link labeled "view" in the row labeled "D"
         Then I should see "Discrepancies found: 4"
         And I should see "integer = 1111111111"
         And I should see "number_1_comma = 22222222.0"
         And I should see "number_1_period = 4.2"
+        And I should see "number = 10.000"
         And I click on the button labeled "0 comments" in the row labeled "number_1_comma = 22222222.0"
         And I click on the first button labeled "Verified data value"
         Then I should see "Saved!"
@@ -56,6 +58,7 @@ Feature: User Interface: The system shall support configuration options to exclu
         And I should see "integer = 1111111111"
         And I should see "number_1_comma = 22222222.0"
         And I should see "number_1_period = 4.2"
+        And I should see "number = 10.000"
         And I click on the button labeled "0 comments" in the row labeled "number_1_period = 4.2"
         And I click on the radio labeled "Open query"
         And I enter "Please review the number value." into the textarea field labeled "Comment"
@@ -95,6 +98,7 @@ Feature: User Interface: The system shall support configuration options to exclu
         Then I should see "Discrepancies found: 4"
         And I should see "integer = 1111111111"
         And I should see "number_1_comma = 22222222.0"
+        And I should see "number = 10.000"
         And I click on the button labeled "Close"
 
         # Disabling the setting restores the closed and verified discrepancies.
