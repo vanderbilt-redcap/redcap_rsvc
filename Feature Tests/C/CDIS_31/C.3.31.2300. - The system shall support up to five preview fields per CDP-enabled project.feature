@@ -21,7 +21,6 @@ Feature: C.3.31.2300. User Interface: The system shall support up to five previe
      #SET UP SMARTHEALTH IT IN CONTROL CENTER 
      #M Only one FHIR system setup is needed to test the functionality. You can skip these steps if you have already done this on another CDIS test. These FHIR settings will allow for validation against smart health IT and ensure REDCap can pull data via FHIR. If you want to validate against your local EHR vendor modification to these steps will be required. 
         When I click on the link labeled "FHIR Systems"
-        Then I should see "This interface enables the connection of REDCap with multiple FHIR (Fast Healthcare Interoperability Resources) systems. FHIR is a standard for electronic healthcare information exchange, while SMART on FHIR provides specifications for integrating apps with Electronic Health Records using FHIR standards and OAuth2 security."
         When I click on the button labeled "Add"
         And I should see a button labeled "Cancel"
         And I enter "Test" into the input field labeled "Client ID:"
@@ -32,8 +31,8 @@ Feature: C.3.31.2300. User Interface: The system shall support up to five previe
         And I enter "https://launch.smarthealthit.org/v/r4/sim/WzIsIiIsIiIsIkFVVE8iLDAsMCwwLCIiLCIiLCIiLCIiLCIiLCIiLCIiLDAsMF0/auth/authorize" into the input field labeled "FHIR Authorize URL"
         And I enter "https://launch.smarthealthit.org/v/r4/sim/WzIsIiIsIiIsIkFVVE8iLDAsMCwwLCIiLCIiLCIiLCIiLCIiLCIiLCIiLDAsMF0/fhir" into the input field labeled "Identity provider (optional)"
         And I enter "http://hospital.smarthealthit.org" into the input field labeled "EHR's patient identifier string for medical record numbers (optional)"
-        And I click on the button labeled "Save"
-        Then I should see "New FHIR system created"
+        And I click on the button labeled "Create FHIR system"
+        Then I should see "FHIR system created"
         And I click on the link labeled "Home"
         And I logout
 
@@ -47,10 +46,10 @@ Feature: C.3.31.2300. User Interface: The system shall support up to five previe
 
     Scenario: C.3.31.2300. User Interface: The system shall support up to five preview fields per CDP-enabled project.
         When I click on the button labeled "Set up mapping for Clinical Data Pull (CDP)"
-        And I click on the button labeled "Add field"
+        And I click on the button labeled "Add another preview field"
         And I click on the button labeled "Select..."
         And I click on "address-city"
-        And I click on the button labeled "Add field"
+        And I click on the button labeled "Add another preview field"
         And I click on the button labeled "Select..."
         And I click on "address-state"
         Then I should see "name-given"

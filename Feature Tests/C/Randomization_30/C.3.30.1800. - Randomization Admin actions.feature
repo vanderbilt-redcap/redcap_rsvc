@@ -30,7 +30,7 @@ Feature: Project Interface Administrator Access: The system shall support the ad
 
     #Adding record with randomization
     And I click on the link labeled "Add / Edit Records"
-    And I select "2" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "2" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Demographics" on the column labeled "Status"
     And I select the radio option "Yes" for the field labeled "Stratification 1"
     And I click on the button labeled "Save & Exit Form"
@@ -46,7 +46,7 @@ Feature: Project Interface Administrator Access: The system shall support the ad
 
     #Adding record with randomization
     And I click on the link labeled "Add / Edit Records"
-    And I select "3" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "3" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Demographics" on the column labeled "Status"
     And I select the radio option "No" for the field labeled "Stratification 1"
     And I click on the button labeled "Save & Exit Form"
@@ -132,7 +132,7 @@ Feature: Project Interface Administrator Access: The system shall support the ad
   Scenario: #C.3.30.1800.0300. Admin can manually randomize a record with reason.
     #VERIFY record is not randomized.
     When I click on the link labeled "Add / Edit Records"
-    And I select "3" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "3" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
     Then I should see a button labeled "Randomize"
     And I should NOT see "Already randomized"
@@ -172,7 +172,7 @@ Feature: Project Interface Administrator Access: The system shall support the ad
 
     #VERIFY the Manual record assignment is reflected in the record.
     When I click on the link labeled "Add / Edit Records"
-    And I select "3" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "3" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
     Then I should see "Already randomized"
     And I should NOT see a button labeled "Randomized"
@@ -215,7 +215,7 @@ Feature: Project Interface Administrator Access: The system shall support the ad
 
     #VERIFY record 2 is now not randomized
     Given I click on the link labeled "Add / Edit Records"
-    And I select "2" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "2" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
     Then I should see a button labeled "Randomize"
 
@@ -249,7 +249,7 @@ Feature: Project Interface Administrator Access: The system shall support the ad
 
     #VERIFY Sequence Unavailable when randomizing a record.
     Given I click on the link labeled "Add / Edit Records"
-    And I select "2" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "2" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
     And I click on the button labeled "Randomize"
     Then I should see "Below you may perform randomization for Record ID"
@@ -292,7 +292,7 @@ Feature: Project Interface Administrator Access: The system shall support the ad
 
     #VERIFY restored value is used when randomizing a record
     Given I click on the link labeled "Add / Edit Records"
-    And I select "2" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "2" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Randomization" on the column labeled "Status"
     And I click on the button labeled "Randomize"
     Then I should see "Below you may perform randomization for Record ID"

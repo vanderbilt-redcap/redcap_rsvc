@@ -33,7 +33,7 @@ Feature: User Interface: The system shall not allow data to be changed on locked
     When I click on the button labeled "Choose action for record"
     And I click on the link labeled "Lock entire record"
     And I click on the button labeled "Lock entire record"
-    Then I should see 'Record "1" is now LOCKED'
+    Then I should see 'Record “1” is now locked'
     # The previous step should likely wait for the page to refresh to prevent interference with the link click below.  For now, we wait:
     And I wait for 10 seconds
 
@@ -42,7 +42,7 @@ Feature: User Interface: The system shall not allow data to be changed on locked
     And I upload a "csv" format file located at "import_files/B.3.16.900.100_ImportChangedLocked.csv", by clicking the button near "Select your CSV data file" to browse for the file, and clicking the button labeled "Upload File" to upload the file
     Then I should see a table header and rows containing the following values in a table:
       | Record | Field Name               | Error Message                                                                                 |
-      | 1      | text_validation_complete | This record has been locked at the record level. No value within this record can be modified. |
+      | 1      | text_validation_complete | This entire record is locked, so import cannot change any of its values                       |
 
     #VERIFY_LOG
     When I click on the link labeled "Logging"

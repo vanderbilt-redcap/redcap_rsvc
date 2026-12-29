@@ -95,7 +95,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         And I click on the radio labeled "Delete entire records"
         And I click on the radio labeled "Enter a custom list of records"
         And I wait for 2 seconds
-        And I enter "3,5" into the textarea field labeled "Step 3: Enter records to delete"
+        And I enter "3,5" into the textarea field labeled "Step 3: Enter the IDs of the records to delete"
         # The following step is positioned here to ensure the record list becomes unfocused, which is required for "Valid list entered" to appear.
         And I select "Arm 1: Arm 1" on the dropdown field labeled "Delete records from a specific arm:"
         Then I should see "Valid list entered"
@@ -138,7 +138,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         When I click on the radio labeled "Delete entire records"
         And I select "Arm 1: Arm 1" on the dropdown field labeled "Delete records from a specific arm:"
         And I click on the radio labeled "Select records from a list"
-        Then I should see "Step 3: Select records to delete"
+        Then I should see "Step 3: Select the records to delete"
         And I wait for 2 seconds
 
         #Note: We need the space before the digits because REDCap has them in the label
@@ -181,7 +181,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Given I click on the checkbox labeled "Data Types" in the row labeled "Event 1"
         When I click on the radio labeled "Enter a custom list of records"
         And I wait for 2 seconds
-        And I enter "1" into the textarea field labeled "Step 3: Enter records to delete"
+        And I enter "1" into the textarea field labeled "Step 3: Enter the IDs of the records to delete"
         # The following step is positioned here to ensure the record list becomes unfocused, which is required for "Valid list entered" to appear.
         And I select "Arm 1: Arm 1" on the dropdown field labeled "Select the instruments to delete for the records specified below in Step 2."
         Then I should see "Valid list entered"
@@ -227,7 +227,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         And I click on the checkbox labeled "Consent" in the row labeled "Event 1"
         When I click on the radio labeled "Enter a custom list of records"
         And I wait for 2 seconds
-        And I enter "4" into the textarea field labeled "Step 3: Enter records to delete"
+        And I enter "4" into the textarea field labeled "Step 3: Enter the IDs of the records to delete"
         # The following step is positioned here to ensure the record list becomes unfocused, which is required for "Valid list entered" to appear.
         And I select "Arm 1: Arm 1" on the dropdown field labeled "Select the instruments to delete for the records specified below in Step 2."      
         Then I should see "Valid list entered"
@@ -268,7 +268,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
  Scenario: #SETUP adding new records to arm 2
         Given I login to REDCap with the user "Test_Admin"
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 5."
@@ -277,7 +277,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 5 successfully added."
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 6."
@@ -286,7 +286,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 6 successfully added."     
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 7."
@@ -295,7 +295,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 7 successfully added."
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 8."
@@ -304,7 +304,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 8 successfully added."  
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 9."
@@ -313,7 +313,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 9 successfully added." 
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 10."
@@ -322,7 +322,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Record ID 10 successfully added."
 
         When I click on the link labeled "Add / Edit Records"
-        And I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        And I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         And I wait for 1 second
         And I click on the button labeled "Add new record for the arm selected above"
         Then I should see "Adding new Record ID 11."
@@ -343,7 +343,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         And I click on the radio labeled "Enter a custom list of records"
         And I wait for 2 seconds
         And I select "Arm 2: Arm Two" on the dropdown field labeled "Delete records from a specific arm:"
-        And I enter "5,7" into the textarea field labeled "Step 3: Enter records to delete"
+        And I enter "5,7" into the textarea field labeled "Step 3: Enter the IDs of the records to delete"
         # The following step is positioned here to ensure the record list becomes unfocused, which is required for "Valid list entered" to appear.
         And I select "Arm 2: Arm Two" on the dropdown field labeled "Delete records from a specific arm:"
         Then I should see "Valid list entered"
@@ -389,7 +389,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         When I click on the radio labeled "Delete entire records"
         And I select "Arm 2: Arm Two" on the dropdown field labeled "Delete records from a specific arm:"
         And I click on the radio labeled "Select records from a list"
-        Then I should see "Step 3: Select records to delete"
+        Then I should see "Step 3: Select the records to delete"
         And I wait for 2 seconds
 
         #Note: We need the space before the digits because REDCap has them in the label
@@ -435,7 +435,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         And I wait for 2 seconds
         And I select "Arm 2: Arm Two" on the dropdown field labeled "Select the instruments to delete for the records specified below in Step 2."
         And I click on the checkbox labeled "Data Types"
-        And I enter "9" into the textarea field labeled "Step 3: Enter records to delete"
+        And I enter "9" into the textarea field labeled "Step 3: Enter the IDs of the records to delete"
         # The following step is positioned here to ensure the record list becomes unfocused, which is required for "Valid list entered" to appear.
         And I select "Arm 2: Arm Two" on the dropdown field labeled "Select the instruments to delete for the records specified below in Step 2."
         Then I should see "Valid list entered"
@@ -482,7 +482,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         And I wait for 2 seconds
         And I select "Arm 2: Arm Two" on the dropdown field labeled "Select the instruments to delete for the records specified below in Step 2."        
         And I click on the checkbox labeled "Data Types"
-        And I enter "10" into the textarea field labeled "Step 3: Enter records to delete"
+        And I enter "10" into the textarea field labeled "Step 3: Enter the IDs of the records to delete"
         # The following step is positioned here to ensure the record list becomes unfocused, which is required for "Valid list entered" to appear.
         And I select "Arm 2: Arm Two" on the dropdown field labeled "Select the instruments to delete for the records specified below in Step 2."
         Then I should see "Valid list entered"
@@ -556,7 +556,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         And I wait for 2 seconds
         And I select "Arm 1: Arm 1" on the dropdown field labeled "Select the instruments to delete for the records specified below in Step 2."
         And I click on the checkbox labeled "Consent" in the row labeled "Event 1"
-        And I enter "1" into the textarea field labeled "Step 3: Enter records to delete"
+        And I enter "1" into the textarea field labeled "Step 3: Enter the IDs of the records to delete"
         # The following step is positioned here to ensure the record list becomes unfocused, which is required for "Valid list entered" to appear.
         And I select "Arm 1: Arm 1" on the dropdown field labeled "Select the instruments to delete for the records specified below in Step 2."
         Then I should see "Valid list entered"
@@ -580,7 +580,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Bulk Record Delete"
         And I wait for 2 seconds
         And I click on the radio labeled "Select records from a list"
-        Then I should see "Step 3: Select records to delete"
+        Then I should see "Step 3: Select the records to delete"
         And I wait for 2 seconds
 
         #Note: We need the space before the digits because REDCap has them in the label
@@ -591,7 +591,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
 
         And I enter "delete" into the input field labeled 'TYPE "DELETE" BELOW'
         And I click on the button labeled "Delete"
-        Then I should see " SUCCESS! Your background deletion request was successfully submitted."
+        Then I should see "Deletion request submitted and will be processed soon"
         And I click on the button labeled "Close"
         Then I should see "Showing 1 to 1 of 1 entries"
         And I should see a table header and rows containing the following values in a table:
@@ -616,7 +616,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
         Then I should see "Bulk Record Delete"
         And I wait for 2 seconds
         And I click on the radio labeled "Select records from a list"
-        Then I should see "Step 3: Select records to delete"
+        Then I should see "Step 3: Select the records to delete"
         And I wait for 2 seconds
 
         #Note: We need the space before the digits because REDCap has them in the label
@@ -627,7 +627,7 @@ Feature: The system shall support Bulk Delete functionality, allowing users to d
 
         And I enter "delete" into the input field labeled 'TYPE "DELETE" BELOW'
         And I click on the button labeled "Delete"
-        Then I should see " SUCCESS! Your background deletion request was successfully submitted."
+        Then I should see "Deletion request submitted and will be processed soon"
         And I click on the button labeled "Close"
         Then I should see a table header and rows containing the following values in a table:
             | Status      | Deletion Time   | Completion Time          | Uploader     | Records Provided| Records Deleted |Total Deletion Time (minutes)| Errors|

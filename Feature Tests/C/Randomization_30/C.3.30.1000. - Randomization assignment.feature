@@ -32,7 +32,7 @@ Feature: C.3.30.1000. User Interface: The system shall support the sequential as
 
         #Verify: The system rejects allocation tables with inconsistent stratum combinations
         Then I should see "ERROR: The following errors occurred. Please address them and try again."
-        And I should see '"3" is not a valid categorical option for the field "gender"'
+        And I should see 'The value "3" is not a valid option for the field "gender"'
 
     Scenario: #C.3.30.1000.0100: The system shall preserve the order of allocation entries within each stratification group as uploaded, and use that order for assignment.
         #Test: Upload an allocation table with shuffled or non-numeric redcap_randomization_number values. Validate that runtime assignment follows row upload order.

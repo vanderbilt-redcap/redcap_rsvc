@@ -23,7 +23,7 @@ Feature: User Interface: The system shall support audit trails for e-Consent Cer
       Then I should see "Enable e-Consent"
       And I should see "Primary settings"
 
-      When I check the checkbox labeled "Allow e-Consent responses to be edited by users?"
+      When I check the checkbox labeled "Allow completed e-Consent responses to be edited by users?"
       And I select "first_name" in the dropdown field labeled "First name field:"
       And I select "Event 1 (Arm 1: Arm 1)" in the dropdown field labeled "First name field:"
       And I select "last_name" in the dropdown field labeled "Last name field:"
@@ -31,7 +31,9 @@ Feature: User Interface: The system shall support audit trails for e-Consent Cer
       And I select "dob" in the dropdown field labeled "Date of birth field:"
       And I select "Event 1 (Arm 1: Arm 1)" in the dropdown field labeled "Date of birth field:"
       And I enter "Participant" into the input field labeled "Custom tag/category for PDF footer:"
-      And I enter "PID [project-id] - [last_name]" into the input field labeled "Custom label for PDF header"
+      And I click on the field labeled "Custom label for PDF header"
+      And I enter "PID [project-id] - [last_name]" into the textarea field labeled "Edit"
+      And I click on the button labeled "Update & Close Editor"
       And I select 'part_sign "Participant signature field"' in the dropdown field labeled "Signature field #1"
       And I check the checkbox labeled "Save to specified field"
       And I select "participant_file" in the dropdown field labeled "Save to specified field:"
@@ -53,7 +55,7 @@ Feature: User Interface: The system shall support audit trails for e-Consent Cer
       And I select "--- select a survey ---" on the dropdown field labeled "Every time the following survey is completed:"
       And I click on "" in the textarea field labeled "When the following logic becomes true"
       And I wait for 1 second
-      And I clear field and enter "[participant_consent_complete]='2'" into the textarea field labeled "Logic Editor"
+      And I clear field and enter "[participant_consent_complete]='2'" into the textarea field labeled "Edit"
       And I click on the button labeled "Update & Close Editor"
       And I check the checkbox labeled "Save as Compact PDF (includes only fields with saved data)"
       And I uncheck the checkbox labeled "Store the translated version of the PDF(if using Multi-language Management)"

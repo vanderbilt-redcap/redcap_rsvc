@@ -15,7 +15,7 @@ Feature: User Interface: The system shall provide the ability to require a reaso
         Then I should see "Project status:  Production"
 
         #SETUP DRW
-        When I click on the button labeled "Additional customizations"
+        When I click on the button labeled "Additional Customizations"
         And I check the checkbox labeled "Require a 'reason' when making changes to existing records?"
         And I click on the button labeled "Save"
         Then I should see "Success! Your changes have been saved."

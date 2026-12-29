@@ -28,6 +28,6 @@ Feature: User Interface: The logging module shall provide the ability to filter 
         And I should see "Filter by user name"
         And I should see "Filter by record"
         And I should see "Filter by records in a DAG"
-        And I should see "Filter by time range from"
+        And I should see "Filter by time range"
         And I should see "Displaying events"
 #END

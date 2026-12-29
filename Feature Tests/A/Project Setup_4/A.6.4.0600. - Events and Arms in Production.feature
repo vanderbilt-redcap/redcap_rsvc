@@ -58,7 +58,7 @@ Feature: A.6.4.0600 Manage project creation, deletion, and settings. Control Cen
         Given I click on the link labeled "Setup"
         And I click on the button labeled "Define My Events"
         And I click on the link labeled "Arm Two"
-        And I click on the link labeled "Rename Arm 2"
+        And I click on the link labeled "Rename arm 2"
         Then I should see a button labeled "Save"
 
         Given I clear field and enter "Arm 2" into the input field labeled "Arm name"
@@ -251,7 +251,7 @@ Feature: A.6.4.0600 Manage project creation, deletion, and settings. Control Cen
         Given I click on the link labeled "Setup"
         And I click on the button labeled "Define My Events"
         And I click on the link labeled "Arm 2"
-        And I click on the link labeled "Rename Arm 2"
+        And I click on the link labeled "Rename arm 2"
         Then I should see "Sorry, but arms can only be renamed by REDCap administrators"
         And I click on the button labeled "Close"
         Then I should see "Arm 2"
@@ -320,9 +320,9 @@ Feature: A.6.4.0600 Manage project creation, deletion, and settings. Control Cen
         And I click on the link labeled "Setup"
         And I click on the button labeled "Define My Events"
         And I click on the link labeled "Arm 1"
-        Then I should see "Rename Arm 1"
+        Then I should see "Rename arm 1"
 
-        When I click on the link labeled "Rename Arm 1"
+        When I click on the link labeled "Rename arm 1"
         Then I should see a button labeled "Save"
 
         Given I clear field and enter "Arm One" into the input field labeled "Arm name"

@@ -210,7 +210,10 @@ Feature: Project Level: The system shall allow the ability to add, edit or delet
         And I click on the link labeled "My Projects"
         And I click on the link labeled "B.2.6.0100.100"
         And I click on the link labeled "User Rights"
-        And I assign an expired expiration date to user "Test User1" with username of "test_user1"
+        And I click on the link labeled "test_user1"
+        And I click on the button labeled "Edit user privileges"
+        And I enter "12/01/2025" in the input field labeled "Expiration Date"
+        And I click on the button labeled "Save Changes"
         ##VERIFY_LOG: Verify Expire User
         And I click on the link labeled "Logging"
         Then I should see a table header and rows containing the following values in the logging table:
@@ -233,7 +236,10 @@ Feature: Project Level: The system shall allow the ability to add, edit or delet
         And I click on the link labeled "My Projects"
         And I click on the link labeled "B.2.6.0100.100"
         And I click on the link labeled "User Rights"
-        And I remove the expiration date to user "Test User1" with username of "test_user1"
+        And I click on the link labeled "test_user1"
+        And I click on the button labeled "Edit user privileges"
+        And I enter "" in the input field labeled "Expiration Date"
+        And I click on the button labeled "Save Changes"
         #The Expiration column shows 'never' for "Test_User1"
         ##VERIFY_LOG: Verify Update user Expiration
         And I click on the link labeled "Logging"

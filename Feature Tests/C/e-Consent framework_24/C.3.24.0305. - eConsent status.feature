@@ -25,7 +25,7 @@ Feature: C.3.24.0305. User Interface: The system shall support the e-Consent Fra
         Then I should see "Enable e-Consent"
         And I should see "Primary settings"
 
-        When I check the checkbox labeled "Allow e-Consent responses to be edited by users?"
+        When I check the checkbox labeled "Allow completed e-Consent responses to be edited by users?"
         And I select 'part_sign "Participant signature field"' in the dropdown field labeled "Signature field #1"
         And I check the checkbox labeled "Save to specified field"
         And I select "participant_file" in the dropdown field labeled "Save to specified field:"
@@ -163,14 +163,14 @@ Feature: C.3.24.0305. User Interface: The system shall support the e-Consent Fra
         And I click on the link labeled "PDF Snapshot Archive"
         Then I should see a table header and rows containing the following values in a table:
             | Name                              | PDF utilized e-Consent Framework | Record | Survey Completed                             | Identifier (Name, DOB) | Version | Type      |
-            | pid13_formParticipantConsent_id2_ |                                  | 2      | Participant Consent (Event 1 (Arm 1: Arm 1)) |                        |         | e-Consent |
-            | pid13_formParticipantConsent_id1_ |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1)) |                        |         | e-Consent |
+            | pid13_formParticipant_Consent_id2_ |                                  | 2      | Participant Consent (Event 1 (Arm 1: Arm 1)) |                        |         | e-Consent |
+            | pid13_formParticipant_Consent_id1_ |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1)) |                        |         | e-Consent |
 
 
-        Given I click on the link labeled "_formParticipantConsent_id1_"
+        Given I click on the link labeled "_formParticipant_Consent_id1_"
         And I should see a signature for the "Participant signature field" field in the downloaded PDF for record "1" and survey "Participant Consent"
 
-        Given I click on the link labeled "_formParticipantConsent_id2_"
+        Given I click on the link labeled "_formParticipant_Consent_id2_"
         And I should see a signature for the "Participant signature field" field in the downloaded PDF for record "2" and survey "Participant Consent"
         #Manual: Close document
 
@@ -182,12 +182,16 @@ Feature: C.3.24.0305. User Interface: The system shall support the e-Consent Fra
             | Username            | Action                    | List of Data Changes OR Fields Exported                                                           |
             | [survey respondent] | e-Consent Certification 2 | e-Consent Certification            |
             |                     |                           | record = "2"                       |
-            |                     |                           | identifier = "email@test.edu"      |
-            |                     |                           | event = "event_1_arm_1"            |
             |                     |                           | instrument = "participant_consent" |
+            |                     |                           | event = "event_1_arm_1"            |
             | [survey respondent] | e-Consent Certification 1 | e-Consent Certification            |
             |                     |                           | record = "1"                       |
-            |                     |                           | identifier = "email@test.edu"      |
-            |                     |                           | event = "event_1_arm_1"            |
             |                     |                           | instrument = "participant_consent" |
+            |                     |                           | event = "event_1_arm_1"            |
+
+        # This checks the same lines as above, but checks later values after a date value that we can't currently match in tests
+        Then I should see a table header and rows containing the following values in the logging table:
+            | Username            | Action                    | List of Data Changes OR Fields Exported                                                           |
+            | [survey respondent] | e-Consent Certification 2 | identifier = "email@test.edu"      |
+            | [survey respondent] | e-Consent Certification 1 | identifier = "email@test.edu"      |
 #END

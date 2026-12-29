@@ -86,7 +86,7 @@ Feature: User Interface: The system shall support the creation, modification, an
       And I select "--- select a survey ---" on the dropdown field labeled "Every time the following survey is completed:"
       And I click on "" in the textarea field labeled "When the following logic becomes true"
       And I wait for 2 seconds
-      And I clear field and enter "[participant_consent_complete]='2' and [coordinator_signature_complete]='2'" into the textarea field labeled "Logic Editor"
+      And I clear field and enter "[participant_consent_complete]='2' and [coordinator_signature_complete]='2'" into the textarea field labeled "Edit"
       And I click on the button labeled "Update & Close Editor"
       And I click on the icon labeled '[All instruments]'
       And I click on the link labeled 'deselect all'
@@ -238,7 +238,7 @@ Feature: User Interface: The system shall support the creation, modification, an
       When I click on the link labeled "CustomCombined_" in the row labeled "Combine both files together"
       And I should see the following values in the last file downloaded
         | Page 1\nParticipant Consent |
-        | Page 3\nCoordinator Signature |
+        | Page 5\nCoordinator Signature |
    #Manual: Close document
 
 
@@ -256,9 +256,9 @@ Feature: User Interface: The system shall support the creation, modification, an
       When I click on the link labeled "Logging"
       Then I should see a table header and rows containing the following values in the logging table:
          | Username            | Action                                   | List of Data Changes OR Fields Exported                                                                                                                                 |
-         | [survey respondent] | Save PDF Snapshot 2                      | Save PDF Snapshot to File Upload Field field = "combo_file (event_1_arm_1)" record = "2" event = "event_1_arm_1" instrument = "coordinator_signature" snapshot_id =     |
+         | [survey respondent] | Save PDF Snapshot 2                      | Save PDF Snapshot to File Upload Field field = "combo_file (event_1_arm_1)" record = "2" event = "event_1_arm_1" instrument = "coordinator_signature"                   |
          | [survey respondent] | Save PDF Snapshot 2                      | Save PDF Snapshot to File Repository record = "2" event = "event_1_arm_1" instrument = "coordinator_signature" snapshot_id =                                            |
-         | [survey respondent] | Save PDF Snapshot 2                      | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_1)" record = "2" event = "event_1_arm_1" instrument = "participant_consent" snapshot_id = |
+         | [survey respondent] | Save PDF Snapshot 2                      | Save PDF Snapshot to File Upload Field field = "participant_file (event_1_arm_1)" record = "2" event = "event_1_arm_1" instrument = "participant_consent"               |
          | [survey respondent] | Save PDF Snapshot 2                      | Save PDF Snapshot to File Repository record = "2" event = "event_1_arm_1" instrument = "participant_consent" snapshot_id =                                              |
          | test_admin          | Create record 2 (Event 1 (Arm 1: Arm 1)) | record_id = '2'                                                                                                                                                         |
          | test_admin          | Create record 1 (Event 1 (Arm 1: Arm 1)) | record_id = '1'                                                                                                                                                         |

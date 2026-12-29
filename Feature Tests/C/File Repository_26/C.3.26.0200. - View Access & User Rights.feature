@@ -71,7 +71,7 @@ Feature: User Interface: The system shall support limiting file repository user 
         And I click on the button labeled "Assign to role"
         And I select "1_FullRights" on the dropdown field labeled "Select Role" in the role selector dropdown
         And I click on the button labeled "Assign"
-        Then I should see "successfully ASSIGNED to the user role"
+        Then I should see "successfully assigned to the role"
         Then I should see a table header and rows containing the following values in a table:
             | Role name               | Username            |
             | —                       | test_admin          |
@@ -88,7 +88,7 @@ Feature: User Interface: The system shall support limiting file repository user 
         And I click on the button labeled "Assign to role"
         And I select "1_FullRights" on the dropdown field labeled "Select Role" in the role selector dropdown
         And I click on the button labeled "Assign"
-        Then I should see "successfully ASSIGNED to the user role"
+        Then I should see "successfully assigned to the role"
         Then I should see a table header and rows containing the following values in a table:
             | Role name               | Username            |
             | —                       | test_admin (Admin User) |
@@ -105,7 +105,7 @@ Feature: User Interface: The system shall support limiting file repository user 
         And I click on the button labeled "Assign to role"
         And I select "3_ReadOnly_Deidentified" on the dropdown field labeled "Select Role" in the role selector dropdown
         And I click on the button labeled "Assign"
-        Then I should see "successfully ASSIGNED to the user role"
+        Then I should see "successfully assigned to the role"
         Then I should see a table header and rows containing the following values in a table:
             | Role name               | Username            |
             | —                       | test_admin (Admin User) |
@@ -121,7 +121,7 @@ Feature: User Interface: The system shall support limiting file repository user 
         And I click on the button labeled "Assign to role"
         And I select "3_ReadOnly_Deidentified" on the dropdown field labeled "Select Role" in the role selector dropdown
         And I click on the button labeled "Assign"
-        Then I should see "successfully ASSIGNED to the user role"
+        Then I should see "successfully assigned to the role"
         Then I should see a table header and rows containing the following values in a table:
             | Role name               | Username            |
             | —                       | test_admin (Admin User) |

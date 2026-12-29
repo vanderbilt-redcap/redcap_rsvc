@@ -73,7 +73,7 @@ Feature: A.3.28.1600. Control Center: The system shall enforce the Restricted Up
 
     #LOCATION 3: Data Resolution Workflow attachment
     When I click on the link labeled "Setup"
-    And I click on the button labeled "Additional customizations"
+    And I click on the button labeled "Additional Customizations"
     And I select "Data Resolution Workflow" on the dropdown field labeled "Enable"
     And I click on the button labeled "Save"
     Then I should see "The Data Resolution Workflow has now been enabled!"

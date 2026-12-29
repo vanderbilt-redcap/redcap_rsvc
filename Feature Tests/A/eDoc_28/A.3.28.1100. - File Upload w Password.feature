@@ -51,7 +51,7 @@ I want to verify that the File Upload field enhancement requires a password or P
     And I create a new project named " A.3.28.1100 " by clicking on "New Project" in the menu bar, selecting "Practice / Just for fun" from the dropdown, choosing file "Project_1.xml", and clicking the "Create Project" button
 #M Once the project is created, you must add Additional Customizations 
 #SETUP ADDITIONAL CUSTOMIZATIONS 
-    When I click on the button labeled "Additional customizations"
+    When I click on the button labeled "Additional Customizations"
     And I check the checkbox labeled "Enable the File Version History for 'File Upload' fields?"
     And I check the checkbox labeled "File Upload' field enhancement: Password verification & automatic external file storage"
 #M for testing for Part 11 this must be enabled 

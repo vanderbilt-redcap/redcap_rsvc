@@ -26,7 +26,9 @@ Feature: User Interface: The system shall support the e-Consent Framework to cre
     And I select "dob" on the dropdown field labeled "Date of birth field"
 
   Scenario:
-    When I enter "PID [project-id] - [last_name]" into the input field labeled "Custom label for PDF header"
+    And I click on the field labeled "Custom label for PDF header"
+    And I enter "PID [project-id] - [last_name]" into the textarea field labeled "Edit"
+    And I click on the button labeled "Update & Close Editor"
     And I click on the button labeled "Save settings"
     Then I should see a table header and rows containing the following values in a table:
       | e-Consent active? | Survey                                      | Location(s) to save the signed consent snapshot    | Custom tag/category | Notes |
@@ -84,7 +86,7 @@ Feature: User Interface: The system shall support the e-Consent Framework to cre
       | .pdf |                                  |      1 | Participant Consent (Event 1 (Arm 1: Arm 1)) | FirstName LastName, 2000-01-01 |         | e-Consent  |
 
   Scenario:
-    When I click on the link labeled "pid13_formParticipantConsent_id1_"
+    When I click on the link labeled "pid13_formParticipant_Consent_id1_"
     Then I should see the following values in the last file downloaded
       | PID 13 - LastName   |
         #Manual: Close document
@@ -92,6 +94,22 @@ Feature: User Interface: The system shall support the e-Consent Framework to cre
   Scenario: ##VERIFY_Logging  ##e-Consent Framework not used, and PDF Snapshot is used
     When I click on the link labeled "Logging"
     Then I should see a table header and rows containing the following values in the logging table:
-      | Username            | Action                    | List of Data Changes OR Fields Exported                                                          |
-      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" event = "event_1_arm_1" instrument = "participant_consent" |
+      | Username            | Action                    | List of Data Changes OR Fields Exported                                   |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification                                                   |
+      |                     |                           | record = "1"                                                              |
+      |                     |                           | instrument = "participant_consent"                                        |
+      |                     |                           | event = "event_1_arm_1"                                                   |
+      |                     |                           | instance = "1"                                                            |
+      |                     |                           | snapshot_id = "1"                                                         |
+      |                     |                           | snapshot_file = "pid13_formParticipant_Consent_id1_                       |
+
+    # This checks the same line as above, but the second half of the changes, since they come after the dated filename that we can't currently match
+    Then I should see a table header and rows containing the following values in the logging table:
+      | Username            | Action                    | List of Data Changes OR Fields Exported                                   |
+      | [survey respondent] | e-Consent Certification 1 | response_id = "1"                                                         |
+      |                     |                           | participant_id = "1"                                                      |
+      |                     |                           | consent_form_version = ""                                                 |
+      |                     |                           | consent_form_language = ""                                                |
+      |                     |                           | consent_form_data_access_group = ""                                       |
+      |                     |                           | identifier = "email@test.edu"                                             |
 #END

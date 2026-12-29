@@ -22,7 +22,7 @@ Feature: A.3.24.3000. The system shall support the ability for administrators to
             | [x]               | Participant Consent |
 
         When I click on the icon in the column labeled "Edit settings" and the row labeled "Participant Consent"
-        When I should see a checkbox labeled "Allow e-Consent responses to be edited by users?" that is unchecked
+        When I should see a checkbox labeled "Allow completed e-Consent responses to be edited by users?" that is unchecked
         And I select 'part_sign "Participant signature field"' in the dropdown field labeled "Signature field #1"
         And I check the checkbox labeled "Save to specified field"
         And I select "participant_file" in the dropdown field labeled "Save to specified field:"
@@ -90,7 +90,7 @@ Feature: A.3.24.3000. The system shall support the ability for administrators to
             | [x]               | Participant Consent |
 
         When I click on the icon in the column labeled "Edit settings" and the row labeled "Participant Consent"
-        When I check the checkbox labeled "Allow e-Consent responses to be edited by users?"
+        When I check the checkbox labeled "Allow completed e-Consent responses to be edited by users?"
         And I select 'part_sign "Participant signature field"' in the dropdown field labeled "Signature field #1"
         And I check the checkbox labeled "Save to specified field"
         And I select "participant_file" in the dropdown field labeled "Save to specified field:"

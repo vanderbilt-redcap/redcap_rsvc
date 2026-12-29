@@ -16,7 +16,6 @@ Feature: C.3.31.3200. User Interface: The system shall support fetching clinical
     #SET UP SMARTHEALTH IT IN CONTROL CENTER 
     #M Only one FHIR system setup is needed to test the functionality. You can skip these steps if you have already done this on another CDIS test. These FHIR settings will allow for validation against smart health IT and ensure REDCap can pull data via FHIR. If you want to validate against your local EHR vendor modification to these steps will be required. 
         When I click on the link labeled "FHIR Systems"
-        Then I should see "This interface enables the connection of REDCap with multiple FHIR (Fast Healthcare Interoperability Resources) systems. FHIR is a standard for electronic healthcare information exchange, while SMART on FHIR provides specifications for integrating apps with Electronic Health Records using FHIR standards and OAuth2 security."
         When I click on the button labeled "Add"
         And I should see a button labeled "Cancel"
         And I enter "Test" into the input field labeled "Client ID:"
@@ -27,8 +26,8 @@ Feature: C.3.31.3200. User Interface: The system shall support fetching clinical
         And I enter "https://launch.smarthealthit.org/v/r4/sim/WzIsIiIsIiIsIkFVVE8iLDAsMCwwLCIiLCIiLCIiLCIiLCIiLCIiLCIiLDAsMF0/auth/authorize" into the input field labeled "FHIR Authorize URL"
         And I enter "https://launch.smarthealthit.org/v/r4/sim/WzIsIiIsIiIsIkFVVE8iLDAsMCwwLCIiLCIiLCIiLCIiLCIiLCIiLCIiLDAsMF0/fhir" into the input field labeled "Identity provider (optional)"
         And I enter "http://hospital.smarthealthit.org" into the input field labeled "EHR's patient identifier string for medical record numbers (optional)"
-        And I click on the button labeled "Save"
-        Then I should see "New FHIR system created"
+        And I click on the button labeled "Create FHIR system"
+        Then I should see "FHIR system created"
         
     #Setup: Add CDM rights for test_admin account
         When I click on the link labeled "Browse Users"
@@ -87,7 +86,7 @@ Feature: C.3.31.3200. User Interface: The system shall support fetching clinical
       Then I should see a table header and rows containing the following values in the logging table:
       | Time / Date | Username | Action | List of Data Changes OR Fields Exported |
       | mm/dd/yyyy hh:mm | test_admin | Manage/Design | Fetch data for Clinical Data Mart (granular mode)|
-      | mm/dd/yyyy hh:mm | test_admin | Update record 2 | first_name = 'Casandra', last_name = 'Emmerich', dob = '1986-05-23', sex = 'F', race = '2106-3', race_all_codes = '2106-3', ethnicity = '2186-5', address_line = '571 Kemmer Gardens Unit 24', address_city = 'Boston', address_state = 'Massachusetts', address_postalcode = '02108', address_country = 'US', phone_home = '555-715-9979', is_deceased = '0', marital_status = 'M', demography_complete = '2'|
-      | mm/dd/yyyy hh:mm | test_admin | Update record 1 | first_name = 'Morris', last_name = 'Lockman', dob = '1970-12-24', sex = 'M', race = '2106-3', race_all_codes = '2106-3', ethnicity = '2186-5', address_line = '1089 Schowalter Manor Unit 75', address_city = 'Somerset', address_state = 'Massachusetts', address_postalcode = '02725', address_country = 'US', phone_home = '555-172-1610', is_deceased = '0', marital_status = 'M', demography_complete = '2'|
+      | mm/dd/yyyy hh:mm | test_admin | Update record 2 | first_name = 'Casandra', last_name = 'Emmerich', dob = '1986-05-23', sex = 'F', race = '2106-3', race_all_codes = '2106-3', ethnicity = '2186-5', address_line = '571 Kemmer Gardens Unit 24', address_city = 'Boston', address_state = 'Massachusetts', address_postalcode = '02108', address_country = 'US', phone_home = '555-715-9979', marital_status = 'M', demography_complete = '2'|
+      | mm/dd/yyyy hh:mm | test_admin | Update record 1 | first_name = 'Morris', last_name = 'Lockman', dob = '1970-12-24', sex = 'M', race = '2106-3', race_all_codes = '2106-3', ethnicity = '2186-5', address_line = '1089 Schowalter Manor Unit 75', address_city = 'Somerset', address_state = 'Massachusetts', address_postalcode = '02725', address_country = 'US', phone_home = '555-172-1610', marital_status = 'M', demography_complete = '2'|
 
 #END

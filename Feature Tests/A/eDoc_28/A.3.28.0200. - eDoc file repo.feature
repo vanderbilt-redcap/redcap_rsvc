@@ -88,4 +88,4 @@ Feature: Control Center: The system shall allow administrators to configure the 
     
     #VERIFY: Upload blocked beyond limit
     When I click the button labeled "Select files to upload" to select and upload "/import_files/BigDataTestProjectDATA2100.csv" to File Repository and see that the upload failed
-    Then I should see "You can not upload the file because doing so will exceed the project storage limit"
+    Then I should see "You cannot upload this file because it would exceed the project storage limit of 2 MB."

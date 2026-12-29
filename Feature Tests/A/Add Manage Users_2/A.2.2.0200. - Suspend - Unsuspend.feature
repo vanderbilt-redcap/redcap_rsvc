@@ -63,7 +63,7 @@ Feature: A.2.2.0200 Add/Manage users
 
     Given I logout
     And I login to REDCap with the user "Test_User1"
-    Then I should see "The following REDCap user account has been suspended:"
+    Then I should see "The REDCap account test_user1 (Test User1) has been suspended."
     And I logout
 
     Given I login to REDCap with the user "Test_Admin"
@@ -81,7 +81,7 @@ Feature: A.2.2.0200 Add/Manage users
 
     Given I logout
     And I login to REDCap with the user "Test_User1"
-    Then I should see "The following REDCap user account has been suspended:"
+    Then I should see "The REDCap account test_user1 (Test User1) has been suspended."
     And I logout
 
     Given I login to REDCap with the user "Test_Admin"
