@@ -37,7 +37,7 @@ Feature: User Interface: The system shall support conditional logic integration 
     And I select "--- select a survey ---" on the dropdown field labeled "Every time the following survey is completed:"
     And I click on "" in the textarea field labeled "When the following logic becomes true"
     And I wait for 1 second
-    And I clear field and enter "[participant_consent_complete]='2'" in the textarea field labeled "Logic Editor"
+    And I clear field and enter "[participant_consent_complete]='2'" in the textarea field labeled "Edit"
     And I click on the button labeled "Update & Close Editor"
     And I check the checkbox labeled "Save as Compact PDF (includes only fields with saved data)"
     And I uncheck the checkbox labeled "Store the translated version of the PDF(if using Multi-language Management)"
@@ -59,7 +59,7 @@ Feature: User Interface: The system shall support conditional logic integration 
     And I select "--- select a survey ---" on the dropdown field labeled "Every time the following survey is completed:"
     And I click on "" in the textarea field labeled "When the following logic becomes true"
     And I wait for 1 second
-    And I clear field and enter "[participant_consent_complete]='2' and [coordinator_signature_complete]='2'" into the textarea field labeled "Logic Editor"
+    And I clear field and enter "[participant_consent_complete]='2' and [coordinator_signature_complete]='2'" into the textarea field labeled "Edit"
     And I click on the button labeled "Update & Close Editor"
     And I check the checkbox labeled "Save as Compact PDF (includes only fields with saved data)"
     And I uncheck the checkbox labeled "Store the translated version of the PDF(if using Multi-language Management)"

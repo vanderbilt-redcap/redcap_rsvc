@@ -52,8 +52,8 @@ As a REDCap administrator
    #VERIFY_FiRe 
     When I click on the link labeled "File Repository"
     And I click on the link labeled "PDF Snapshot Archive"
-    Then I should see "pid13_formParticipantConsent_id1_"
-    Given I click on the link labeled "_formParticipantConsent_id1_"
+    Then I should see "pid13_formParticipant_Consent_id1_"
+    Given I click on the link labeled "_formParticipant_Consent_id1_"
     Then I should see the following values in the last file downloaded
       | PID 13 - LastNameLocal |
       | FirstName LastNameLocal, 2000-01-01, Version: 1.0, Participant     |
@@ -104,8 +104,8 @@ As a REDCap administrator
    #VERIFY_FiRe 
     When I click on the link labeled "File Repository"
     And I click on the link labeled "PDF Snapshot Archive"
-    Then I should see "pid14_formParticipantConsent_id1_"
-    Given I click on the link labeled "_formParticipantConsent_id1_"
+    Then I should see "pid14_formParticipant_Consent_id1_"
+    Given I click on the link labeled "_formParticipant_Consent_id1_"
     Then I should see the following values in the last file downloaded
       | PID 14 - LastNameAzure |
       | FirstName LastNameAzure, 2000-01-01, Version: 1.0, Participant     |
@@ -118,13 +118,13 @@ As a REDCap administrator
       | FirstName LastNameAzure, 2000-01-01, Version: 1.0, Participant |
 
   Scenario: A.3.28.0100.0300 – Configure Amazon S3 Storage
-# Requires AWS access key, secret key, bucket name, and region. # Site must verify file appearance in the configured S3 bucket. 
+# Requires S3 access key, secret key, bucket name, and region. # Site must verify file appearance in the configured S3 bucket. 
     Given I click on the link labeled "Control Center"
     And I click on the link labeled "File Upload Settings"
     And I select "Amazon S3" on the dropdown field labeled "STORAGE LOCATION OF UPLOADED FILES"
     #Manual: These settings will only work for automation.  Manual testing will require an account specified to your site.
-    And I enter "minioadmin" into the input field labeled "AWS Access Key"
-    And I enter "minioadmin" into the input field labeled "AWS Secret Key"
+    And I enter "minioadmin" into the input field labeled "S3 Access Key"
+    And I enter "minioadmin" into the input field labeled "S3 Secret Key"
     And I enter "mybucket" into the input field labeled "Bucket"
     And I enter "http://minio.local:9000" into the input field labeled "S3 Custom Endpoint"
     And I click on the button labeled "Save Changes"
@@ -157,8 +157,8 @@ As a REDCap administrator
    #VERIFY_FiRe 
     When I click on the link labeled "File Repository"
     And I click on the link labeled "PDF Snapshot Archive"
-    Then I should see "pid15_formParticipantConsent_id1_"
-    Given I click on the link labeled "_formParticipantConsent_id1_"
+    Then I should see "pid15_formParticipant_Consent_id1_"
+    Given I click on the link labeled "_formParticipant_Consent_id1_"
     Then I should see the following values in the last file downloaded
       | PID 15 - LastNameS3 |
       | FirstName LastNameS3, 2000-01-01, Version: 1.0, Participant     |
@@ -208,8 +208,8 @@ As a REDCap administrator
    #VERIFY_FiRe 
     When I click on the link labeled "File Repository"
     And I click on the link labeled "PDF Snapshot Archive"
-    Then I should see "pid16_formParticipantConsent_id1_"
-    Given I click on the link labeled "_formParticipantConsent_id1_"
+    Then I should see "pid16_formParticipant_Consent_id1_"
+    Given I click on the link labeled "_formParticipant_Consent_id1_"
     Then I should see the following values in the last file downloaded
       | PID 16 - LastNameGCS |
       | FirstName LastNameGCS, 2000-01-01, Version: 1.0, Participant     |
@@ -257,8 +257,8 @@ As a REDCap administrator
    #VERIFY_FiRe 
     When I click on the link labeled "File Repository"
     And I click on the link labeled "PDF Snapshot Archive"
-    Then I should see "pid17_formParticipantConsent_id1_"
-    Given I click on the link labeled "_formParticipantConsent_id1_"
+    Then I should see "pid17_formParticipant_Consent_id1_"
+    Given I click on the link labeled "_formParticipant_Consent_id1_"
     Then I should see the following values in the last file downloaded
       | PID 17 - LastNameWebDAV |
       | FirstName LastNameWebDAV, 2000-01-01, Version: 1.0, Participant     |

@@ -31,7 +31,7 @@ Feature: User Interface: The system shall support editing of user defined rules.
         Then  I check the User Right named "Data Quality - Create & edit rules"
         Then  I check the User Right named "Data Quality - Execute rules"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_user1" was successfully edited'
+        Then I should see 'The project rights for user "test_user1" were successfully updated'
 
         #FUNCTIONAL_REQUIREMENT
         ##ACTION: Manual rule add
@@ -41,7 +41,7 @@ Feature: User Interface: The system shall support editing of user defined rules.
         When I enter "Integer" into the textarea field labeled "Enter descriptive name for new rule"
         And I click on "" in the textarea field labeled "Enter logic for new rule"
         And I wait for 1 second
-        And I clear field and enter "[integer]='1'" in the textarea field labeled "Logic Editor"
+        And I clear field and enter "[integer]='1'" in the textarea field labeled "Edit"
         And I click on the button labeled "Update & Close Editor"
         And I click on the button labeled "Add"
         ##VERIFY
@@ -74,7 +74,7 @@ Feature: User Interface: The system shall support editing of user defined rules.
         And I click on the button labeled "Edit user privileges"
         Then  I uncheck the User Right named "Data Quality - Create & edit rules"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_user1" was successfully edited'
+        Then I should see 'The project rights for user "test_user1" were successfully updated'
 
 
         #FUNCTIONAL_REQUIREMENT
@@ -109,7 +109,7 @@ Feature: User Interface: The system shall support editing of user defined rules.
         Then  I check the User Right named "Data Quality - Create & edit rules"
         Then  I uncheck the User Right named "Data Quality - Execute rules"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_user1" was successfully edited'
+        Then I should see 'The project rights for user "test_user1" were successfully updated'
 
         #FUNCTIONAL_REQUIREMENT
         ##ACTION: can add rule and cannot execute rules

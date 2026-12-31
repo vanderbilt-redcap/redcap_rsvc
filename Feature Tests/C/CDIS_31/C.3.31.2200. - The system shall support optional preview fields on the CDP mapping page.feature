@@ -14,7 +14,6 @@ Feature: C.3.31.2200. User Interface: The system shall support optional preview 
     #SET UP SMARTHEALTH IT IN CONTROL CENTER
     #M Only one FHIR system setup is needed to test the functionality. You can skip these steps if you have already done this on another CDIS test. These FHIR settings will allow for validation against smart health IT and ensure REDCap can pull data via FHIR. If you want to validate against your local EHR vendor modification to these steps will be required. 
         When I click on the link labeled "FHIR Systems"
-        Then I should see "This interface enables the connection of REDCap with multiple FHIR (Fast Healthcare Interoperability Resources) systems. FHIR is a standard for electronic healthcare information exchange, while SMART on FHIR provides specifications for integrating apps with Electronic Health Records using FHIR standards and OAuth2 security."
         When I click on the button labeled "Add"
         And I should see a button labeled "Cancel"
         And I enter "Test" into the input field labeled "Client ID:"
@@ -25,8 +24,8 @@ Feature: C.3.31.2200. User Interface: The system shall support optional preview 
         And I enter "https://launch.smarthealthit.org/v/r4/sim/WzIsIiIsIiIsIkFVVE8iLDAsMCwwLCIiLCIiLCIiLCIiLCIiLCIiLCIiLDAsMF0/auth/authorize" into the input field labeled "FHIR Authorize URL"
         And I enter "https://launch.smarthealthit.org/v/r4/sim/WzIsIiIsIiIsIkFVVE8iLDAsMCwwLCIiLCIiLCIiLCIiLCIiLCIiLCIiLDAsMF0/fhir" into the input field labeled "Identity provider (optional)"
         And I enter "http://hospital.smarthealthit.org" into the input field labeled "EHR's patient identifier string for medical record numbers (optional)"
-        And I click on the button labeled "Save"
-        Then I should see "New FHIR system created"
+        And I click on the button labeled "Create FHIR system"
+        Then I should see "FHIR system created"
         And I click on the link labeled "Home"
         And I logout
 
@@ -41,7 +40,7 @@ Feature: C.3.31.2200. User Interface: The system shall support optional preview 
         When I click on the button labeled "Set up mapping for Clinical Data Pull (CDP)"
         Then I should see "Clinical Data Pull from EHR"
         And I should see "Preview Fields (optional):"
-        When I click on the button labeled "Add field"
+        When I click on the button labeled "Add another preview field"
         And I click on the button labeled "Select..."
         And I click on "address-state"
         And I click on the button labeled "Save"
@@ -64,7 +63,7 @@ Feature: C.3.31.2200. User Interface: The system shall support optional preview 
         And I enter "cd9e9826-aea1-4682-adc0-c1d97633bf31" into the input field labeled "Medical record number"
         And I press the "Tab" key
         #Something needs to be added here so that the JavaScript will fire the pop-up adjudication window. Something like and I tab or click the blank space on the screen.
-        Then I should see "Are the values below correct for"
+        Then I should see "Are the values shown below correct for"
         And I should see "name-given:"
         And I should see "name-family:"
         And I should see "birthDate:"

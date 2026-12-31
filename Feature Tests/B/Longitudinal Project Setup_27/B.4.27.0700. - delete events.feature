@@ -39,7 +39,7 @@ Feature: User Interface: Longitudinal Project Settings: The system shall require
     ##VERIFY
     Then I should see "Arm 1"
     And I should see a link labeled "Arm 1"
-    But I should NOT see a link labeled "Delete Arm 1"
+    But I should NOT see a link labeled "Delete arm 1"
     And I should NOT see the Delete image for the Event named "Event 1"
 
     #FUNCTIONAL REQUIREMENT
@@ -68,7 +68,7 @@ Feature: User Interface: Longitudinal Project Settings: The system shall require
     And I should NOT see "Event 1"
 
     Given I should see a link labeled "Arm 1"
-    When I click on the link labeled "Delete Arm 1"
+    When I click on the link labeled "Delete arm 1"
 
     Then I should see an alert box with the following text: "DELETE ARM 1?"
     #Manual: Click "OK" to confirm; ATS does this automatically

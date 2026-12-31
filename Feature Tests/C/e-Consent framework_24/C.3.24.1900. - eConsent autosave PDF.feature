@@ -24,7 +24,7 @@ Feature: User Interface: The system shall support the e-Consent Framework to opt
       Then I should see "Enable e-Consent"
       And I should see "Primary settings"
 
-      When I check the checkbox labeled "Allow e-Consent responses to be edited by users?"
+      When I check the checkbox labeled "Allow completed e-Consent responses to be edited by users?"
       And I select "first_name" in the dropdown field labeled "First name field:"
       And I select "Event 1 (Arm 1: Arm 1)" in the dropdown field labeled "First name field:"
       And I select "last_name" in the dropdown field labeled "Last name field:"
@@ -32,7 +32,9 @@ Feature: User Interface: The system shall support the e-Consent Framework to opt
       And I select "dob" in the dropdown field labeled "Date of birth field:"
       And I select "Event 1 (Arm 1: Arm 1)" in the dropdown field labeled "Date of birth field:"
       And I enter "Participant" into the input field labeled "Custom tag/category for PDF footer:"
-      And I enter "PID [project-id] - [last_name]" into the input field labeled "Custom label for PDF header"
+      And I click on the field labeled "Custom label for PDF header"
+      And I enter "PID [project-id] - [last_name]" into the textarea field labeled "Edit"
+      And I click on the button labeled "Update & Close Editor"
       And I select 'part_sign "Participant signature field"' in the dropdown field labeled "Signature field #1"
       And I check the checkbox labeled "Save to specified field"
       And I select "participant_file" in the dropdown field labeled "Save to specified field:"
@@ -102,7 +104,7 @@ Feature: User Interface: The system shall support the e-Consent Framework to opt
          | Name | PDF utilized e-Consent Framework | Record | Survey Completed                             | Identifier (Name, DOB)        | Version | Type                  |
          | .pdf |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1)) | FirstName LastName, 2000-01-01 |         | e-Consent Participant |
 
-      When I click on the link labeled "pid13_formParticipantConsent_id1"
+      When I click on the link labeled "pid13_formParticipant_Consent_id1"
       Then I should see the following values in the last file downloaded
         | PID 13 - LastName   |
         | Participant Consent |
@@ -116,12 +118,16 @@ Feature: User Interface: The system shall support the e-Consent Framework to opt
          | Username            | Action                    | List of Data Changes OR Fields             |
          | [survey respondent] | Save PDF Snapshot 1       | Save PDF Snapshot to File Upload Field     |
          |                     |                           | field = "participant_file (event_1_arm_1)" |
-         |                     |                           | record = "1"                               |
-         |                     |                           | event = "event_1_arm_1"                    |
-         |                     |                           | instrument = "participant_consent"         |
          | [survey respondent] | e-Consent Certification 1 | e-Consent Certification                    |
          |                     |                           | record = "1"                               |
-         |                     |                           | identifier = "email@test.edu"              |
-         |                     |                           | event = "event_1_arm_1"                    |
          |                     |                           | instrument = "participant_consent"         |
+         |                     |                           | event = "event_1_arm_1"                    |
+
+      # This checks the same lines as above, but checked the second half of them after dated values that we can't currently match in a test
+      Then I should see a table header and rows containing the following values in the logging table:
+         | Username            | Action                    | List of Data Changes OR Fields             |
+         | [survey respondent] | Save PDF Snapshot 1       | record = "1"                               |
+         |                     |                           | instrument = "participant_consent"         |
+         |                     |                           | event = "event_1_arm_1"                    |
+         | [survey respondent] | e-Consent Certification 1 | identifier = "email@test.edu"              |
 #END

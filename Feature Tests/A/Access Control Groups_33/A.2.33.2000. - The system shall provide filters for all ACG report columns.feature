@@ -58,8 +58,10 @@ Feature: A.2.33.2000.: The system shall provide filters for all ACG report colum
             |test_user2     |No Rights              |1             |PID 13                                             |lock_record_customize data_import_tool data_comparison_tool data_logging email_logging file_repository user_rights data_access_groups graphical reports design alerts calendar record_create record_rename record_delete participants data_quality_design data_quality_execute data_quality_resolution|
        
        #FUNCTIONAL_REQUIREMENT
-       And I select "PID 13 a2332000" on the dropdown field labeled "Filter projects..."
-       And I select "test_admin (Admin User)" on the dropdown field labeled "Filter users..."
+       And I click on the textarea labeled "Filter projects..."
+       And I click on "PID 13 a2332000"
+       And I click on the textarea labeled "Filter users..."
+       And I click on "test_admin (Admin User)"
        And I should see a table header and rows containing the following values in a table:
             | User       | Access Control Group  | Project Count      | Projects granting Non-compliant Rights to this User | Non-compliant Rights     |
             | test_admin | No Rights             | 1                  | PID 13 a2332000                                     | data_export_instruments data_import_tool data_comparison_tool data_logging file_repository user_rights data_access_groups graphical reports design alerts calendar data_entry mobile_app mobile_app_download_data record_create participants data_quality_design data_quality_execute  |

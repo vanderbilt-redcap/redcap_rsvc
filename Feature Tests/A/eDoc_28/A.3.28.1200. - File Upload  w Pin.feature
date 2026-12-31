@@ -71,7 +71,7 @@ Feature: A.3.28.1200. Control Center: The system shall support Record-level Lock
     And I check the checkbox in the column labeled "Also display E-signature option on instrument?" and the row labeled "Text Validation"
 #SETUP ADDITIONAL CUSTOMIZATIONS 
     When I click on the link labeled "Setup"
-    When I click on the button labeled "Additional customizations"
+    When I click on the button labeled "Additional Customizations"
     And I check the checkbox labeled "Enable the Record-level Locking Enhancement: PDF confirmation & automatic external file storage?"
 #M for testing for Part 11 this must be enabled 
     And I check the checkbox labeled "Require a 'reason' when making changes to existing records?"
@@ -188,7 +188,7 @@ Feature: A.3.28.1200. Control Center: The system shall support Record-level Lock
     When I click on the button labeled "Choose action for record"
     And I click on the link labeled "Unlock entire record"
     And I click on the button labeled "Unlock entire record"
-    Then I should see 'Record "3" is now UNLOCKED'
+    Then I should see 'Record “3” is now unlocked'
     #REDCap reloads the record home page after displaying the confirmation.
     And I wait for 5 seconds
     When I click on the button labeled "Choose action for record"
@@ -206,7 +206,7 @@ Feature: A.3.28.1200. Control Center: The system shall support Record-level Lock
     Then I should see "Instrument locked by test_admin"
     And I should see "E-signed by test_admin"
     When I click on the button labeled "Unlock form"
-    Then I should see "Unlocking this form will also negate the current e-signature"
+    Then I should see "Unlock this form and invalidate the existing e-signature for this record?"
     When I click on the button labeled "Unlock"
     Then I should see "UNLOCK SUCCESSFUL!"
     When I click on the button labeled "Close"

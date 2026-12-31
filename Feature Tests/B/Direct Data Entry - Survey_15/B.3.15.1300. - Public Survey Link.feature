@@ -18,7 +18,7 @@ Feature: User Interface: Survey distribution: The system shall allow creation of
 
     #SETUP - enable first instrument survey
     When I click on the button labeled "Enable public survey"
-    Then I should see "Set up my survey for data collection instrument"
+    Then I should see "Set up the survey"
     When I click on the button labeled "Save Changes"
     Then I should see "Data Collection Instruments"
 

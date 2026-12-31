@@ -55,7 +55,7 @@ Feature: Control Center: The system shall allow users to edit survey responses t
         ##ACTION: Enable editing survey responses for survey instrument
         When I check the checkbox in the column labeled "Edit Survey Responses" and the row labeled "Survey"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_admin" was successfully edited'
+        Then I should see 'The project rights for user "test_admin" were successfully updated'
 
         #SETUP Check edit survey function in a  record
         Given I click on the link labeled "Record Status Dashboard"

@@ -39,7 +39,7 @@ Feature: User Interface: The system shall support the following statuses for sur
 
         #FUNCTIONAL REQUIREMENT
         ##ACTION Survey mode Partial Survey Response
-        Given I click on the button labeled "Add new record for this arm"
+        Given I click on the button labeled "Add a new record in this arm"
         When I click the bubble to add a record for the "Survey" longitudinal instrument on event "Event Three"
         And I click on the button labeled "More save options"
         And I click on the link labeled "Save & Stay"

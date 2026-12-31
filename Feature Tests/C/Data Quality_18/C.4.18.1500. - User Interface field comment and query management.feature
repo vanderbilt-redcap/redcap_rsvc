@@ -10,7 +10,7 @@ Feature: C.4.18.1500. User Interface: The system shall support configuring field
 
         #FUNCTIONAL_REQUIREMENT
         ##ACTION: configure the Field Comment Log
-        When I click on the button labeled "Additional customizations"
+        When I click on the button labeled "Additional Customizations"
         And I select "Field Comment Log" on the dropdown field labeled "Enable the Field Comment Log or Data Resolution Workflow"
         And I click on the button labeled "Save"
         Then I should see "Success! Your changes have been saved."
@@ -41,7 +41,7 @@ Feature: C.4.18.1500. User Interface: The system shall support configuring field
         #FUNCTIONAL_REQUIREMENT
         ##ACTION: configure the Data Resolution Workflow
         When I click on the link labeled "Setup"
-        And I click on the button labeled "Additional customizations"
+        And I click on the button labeled "Additional Customizations"
         And I select "Data Resolution Workflow" on the dropdown field labeled "Enable the Field Comment Log or Data Resolution Workflow"
         And I click on the button labeled "Save"
         Then I should see "The Data Resolution Workflow has now been enabled!"

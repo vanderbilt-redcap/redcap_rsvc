@@ -14,7 +14,7 @@ Feature: C.3.30.0300 	User Interface: The system shall allow user rights configu
     And I check the checkbox labeled "Dashboard"
     And I check the checkbox labeled "Randomize"
     And I click on the button labeled "Save Changes"
-    Then I should see 'User "Test_User1" was successfully edited' 
+    Then I should see 'The project rights for user "Test_User1" were successfully updated' 
 
   Scenario: C.3.30.0300.0100. User with Randomization Setup rights can use Randomization Module Setup Configuration page.
     When I click on the link labeled "Setup"
@@ -33,7 +33,7 @@ Feature: C.3.30.0300 	User Interface: The system shall allow user rights configu
     And I click on the button labeled "Edit user privileges"
     And I uncheck the checkbox labeled "Setup"
     And I click on the button labeled "Save Changes"
-    Then I should see 'User "test_user1" was successfully edited'
+    Then I should see 'The project rights for user "test_user1" were successfully updated'
 
     When I click on the link labeled "Setup"
     And I click on the button labeled "Set up randomization"

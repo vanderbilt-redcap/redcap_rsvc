@@ -67,7 +67,7 @@ Feature: User Interface: The system shall support the ability to limit access to
         And I click on the button labeled "Close"
         Given I check the User Right named "Lock/Unlock *Entire* Records (record level)"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_user1" was successfully edited'
+        Then I should see 'The project rights for user "test_user1" were successfully updated'
 
         ##ACTION - Assign users rights for Test_User2; Disable Lock/Unlock Records
         Given I click on the link labeled "Test User2"
@@ -76,7 +76,7 @@ Feature: User Interface: The system shall support the ability to limit access to
         And I check the User Right named "Record Locking Customization"
         And I select the User Right named "Lock/Unlock Records" and choose "Disabled"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_user2" was successfully edited'
+        Then I should see 'The project rights for user "test_user2" were successfully updated'
 
         ##ACTION - Assign users rights for Test_User3; Enable Locking / Unlocking records
         Given I click on the link labeled "Test User3"
@@ -85,7 +85,7 @@ Feature: User Interface: The system shall support the ability to limit access to
         And I uncheck the User Right named "Record Locking Customization"
         And I select the User Right named "Lock/Unlock Records" and choose "Locking / Unlocking"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_user3" was successfully edited'
+        Then I should see 'The project rights for user "test_user3" were successfully updated'
 
         ##ACTION - Assign users rights for Test_User4;  Disable Lock/Unlock Records
         Given I click on the link labeled "Test User4"
@@ -95,7 +95,7 @@ Feature: User Interface: The system shall support the ability to limit access to
         And I select the User Right named "Lock/Unlock Records" and choose "Disabled"
         When I click on the radio in the column labeled "View & Edit" and the row labeled "Text Validation"
         And I click on the button labeled "Save Changes"
-        Then I should see 'User "test_user4" was successfully edited'
+        Then I should see 'The project rights for user "test_user4" were successfully updated'
 
     Scenario: #VERIFY_LOG
         When I click on the link labeled "Logging"

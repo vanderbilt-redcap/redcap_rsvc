@@ -46,7 +46,7 @@ Feature: B.3.14.1300. - User Interface: Add/Edit Records: The system shall suppo
         Then I should see "Add / Edit Records"
 
         ##ACTION: Switch to Arm 2
-        When I select "Arm 2: Arm Two" on the dropdown field labeled "Choose an existing Record ID"
+        When I select "Arm 2: Arm Two" on the dropdown field labeled "Select an existing record (Record ID)"
         Then I should see "Arm 2"
         Given I logout
 

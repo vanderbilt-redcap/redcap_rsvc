@@ -84,7 +84,7 @@ Feature: User Interface: The tool shall display locked status of forms for all r
         When I click on the span element labeled "Choose action for record"
         And I click on the link labeled "Lock entire record"
         And I click on the button labeled "Lock entire record"
-        Then I should see 'Record "3" is now LOCKED'
+        Then I should see 'Record “3” is now locked'
         # The previous step should likely wait for the page to refresh to prevent interference with the link click below.  For now, we wait:
         And I wait for 10 seconds
 
@@ -113,7 +113,7 @@ Feature: User Interface: The tool shall display locked status of forms for all r
         When I click on the span element labeled "Choose action for record"
         And I click on the link labeled "Unlock entire record"
         And I click on the button labeled "Unlock entire record"
-        Then I should see 'Record "3" is now UNLOCKED'
+        Then I should see 'Record “3” is now unlocked'
         # The previous step should likely wait for the page to refresh to prevent interference with the link click below.  For now, we wait:
         And I wait for 10 seconds
         

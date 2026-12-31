@@ -30,7 +30,7 @@ Feature: Project Interface Administrator Access: The system shall support admini
 
     #Create Record for one stratum
     When I click on the link labeled "Add / Edit Records"
-    And I select "1" on the dropdown field labeled "Choose an existing Record ID"
+    And I select "1" on the dropdown field labeled "Select an existing record (Record ID)"
     And I click the bubble for the row labeled "Demographics" on the column labeled "Status"
     And I select the radio option "Yes" for the field labeled "Stratification 1"
     And I click on the button labeled "Save & Exit Form"

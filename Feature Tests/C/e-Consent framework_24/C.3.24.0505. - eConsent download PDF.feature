@@ -79,7 +79,7 @@ Feature: C.3.24.0505. User Interface: The system shall support the e-Consent Fra
             | Name | PDF utilized e-Consent Framework | Record | Survey Completed                             | Identifier (Name, DOB)         | Version | Type                  |
             | .pdf |                                  | 1      | Participant Consent (Event 1 (Arm 1: Arm 1)) | FirstName LastName, 2000-01-01 |         | e-Consent Participant |
 
-        When I click on the link labeled "pid13_formParticipantConsent_id1"
+        When I click on the link labeled "pid13_formParticipant_Consent_id1"
         Then I should see the following values in the last file downloaded
           | PID 13 - LastName   |
           | Participant Consent |
@@ -91,5 +91,10 @@ Feature: C.3.24.0505. User Interface: The system shall support the e-Consent Fra
         When I click on the link labeled "Logging"
         Then I should see a table header and rows containing the following values in the logging table:
             | Username            | Action                    | List of Data Changes OR Fields Exported                                                          |
-            | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" consent_form_version = "1.0" event = "event_1_arm_1" instrument = "participant_consent" |
+            | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent" event = "event_1_arm_1"  |
+
+        # Verifies the second half of the same row as above (because there are variables in the middle we can't match in automation)
+        Then I should see a table header and rows containing the following values in the logging table:
+            | Username            | Action                    | List of Data Changes OR Fields Exported                                                                                   |
+            | [survey respondent] | e-Consent Certification 1 | consent_form_version = "1.0" consent_form_language = "" consent_form_data_access_group = "" identifier = "email@test.edu" |
 #END

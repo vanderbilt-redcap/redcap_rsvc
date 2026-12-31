@@ -11,8 +11,8 @@ Feature: A.2.19.1000 PIN usage instead of password
     Scenario: A.2.19.1000.0100. Disable Security & Authentication Configuration – Password only   
         When I click on the link labeled "Control Center"
         And I click on the link labeled "Modules/Services Configuration"
-        And I select "Enabled using SFTP" on the dropdown field labeled "Enable this system-level setting for password verification for File Upload fields AND enable the external storage device?"
-        And I select "Enabled using SFTP" on the dropdown field labeled "Enable the external storage device and choose storage method (SFTP, WebDAV, Azure, S3):"
+        And I select "Enabled via SFTP" on the dropdown field labeled "Enable this system-level setting for password verification for File Upload fields AND enable the external storage device?"
+        And I select "Enabled via SFTP" on the dropdown field labeled "Enable the external storage device and choose storage method (SFTP, WebDAV, Azure, S3):"
         And I click on the button labeled "Save Changes"
         Then I should see "Your system configuration values have now been changed!"
 
@@ -25,7 +25,7 @@ Feature: A.2.19.1000 PIN usage instead of password
     #Verify project-level options are still visible
         When I click on the link labeled "My Projects"
         And I click on the link labeled "A.2.19.1000"
-        When I click on the button labeled "Additional customizations"
+        When I click on the button labeled "Additional Customizations"
         Then I should see "Enable 'File Upload' field enhancement: Password verification & automatic external file storage"
         When I check the checkbox labeled "Enable 'File Upload' field enhancement: Password verification & automatic external file storage"
         And I click on the button labeled "Save" 

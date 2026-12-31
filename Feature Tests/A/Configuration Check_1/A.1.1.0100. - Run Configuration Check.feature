@@ -21,7 +21,7 @@ Feature: A.1.1.0100. Run Configuration Check test page
         And I should see "TEST 1"
         And I should see "SUCCESSFUL! - All necessary files and folders were found."
         And I should see "TEST 2"
-        And I should see 'SUCCESSFUL! - The table "redcap_config" in the MySQL database named'
+        And I should see 'SUCCESSFUL! - The redcap_config table in the MySQL database'
         And I should see "TEST 3"
         And I should see "SUCCESSFUL! - Your REDCap database structure is correct!"
         And I should see "TEST 4"

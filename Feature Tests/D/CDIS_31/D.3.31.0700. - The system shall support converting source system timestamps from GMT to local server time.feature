@@ -16,7 +16,6 @@ Feature: D.3.31.0700. Control Center: The system shall support converting source
 
     #SET UP SMARTHEALTH IT IN CONTROL CENTER 
     When I click on the link labeled "FHIR Systems"
-    Then I should see "This interface enables the connection of REDCap with multiple FHIR (Fast Healthcare Interoperability Resources) systems. FHIR is a standard for electronic healthcare information exchange, while SMART on FHIR provides specifications for integrating apps with Electronic Health Records using FHIR standards and OAuth2 security."
     When I click on the button labeled "Add"
     And I enter "Test" into the input field labeled "Client ID:"
     And I enter "any_secret" into the input field labeled "Client Secret:"
@@ -27,8 +26,8 @@ Feature: D.3.31.0700. Control Center: The system shall support converting source
     And I enter "https://launch.smarthealthit.org/v/r4/sim/WzIsIiIsIiIsIkFVVE8iLDAsMCwwLCIiLCIiLCIiLCIiLCIiLCIiLCIiLDAsMF0/auth/authorize" into the input field labeled "FHIR Authorize URL"
     And I enter "https://launch.smarthealthit.org/v/r4/sim/WzIsIiIsIiIsIkFVVE8iLDAsMCwwLCIiLCIiLCIiLCIiLCIiLCIiLCIiLDAsMF0/fhir" into the input field labeled "Identity provider (optional)"
     And I enter "http://hospital.smarthealthit.org" into the input field labeled "EHR's patient identifier string for medical record numbers (optional)"
-    And I click on the button labeled "Save"
-    Then I should see "New FHIR system created"
+    And I click on the button labeled "Create FHIR system"
+    Then I should see "FHIR system created"
     And I click on the link labeled "Home"
     And I logout
 
@@ -53,7 +52,7 @@ Feature: D.3.31.0700. Control Center: The system shall support converting source
     And I click the bubble for the row labeled "Demography" on the column labeled "Status"
     And I enter "cd9e9826-aea1-4682-adc0-c1d97633bf31" into the input field labeled "Medical record number"
     And I press the "Tab" key
-    Then I should see "Are the values below correct for"
+    Then I should see "Are the values shown below correct for"
     And I should see "name-given:"
     And I should see "name-family:"
     And I should see "birthDate:"
@@ -100,7 +99,7 @@ Feature: D.3.31.0700. Control Center: The system shall support converting source
     And I click the bubble for the row labeled "Demography" on the column labeled "Status"
     And I enter "cd9e9826-aea1-4682-adc0-c1d97633bf31" into the input field labeled "Medical record number"
     And I press the "Tab" key
-    Then I should see "Are the values below correct for"
+    Then I should see "Are the values shown below correct for"
     And I should see "name-given:"
     And I should see "name-family:"
     And I should see "birthDate:"

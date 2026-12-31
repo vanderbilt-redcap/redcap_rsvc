@@ -39,9 +39,11 @@ Feature: User Interface: The system shall support the e-Consent Framework to cus
     Then I should see "Enable e-Consent"
     And I should see "Primary settings"
 
-    When I check the checkbox labeled "Allow e-Consent responses to be edited by users?"
+    When I check the checkbox labeled "Allow completed e-Consent responses to be edited by users?"
     And I enter "Coordinator" into the input field labeled "Custom tag/category for PDF footer:"
-    And I enter "PID [project-id] - [last_name]" into the input field labeled "Custom label for PDF header"
+    And I click on the field labeled "Custom label for PDF header"
+    And I enter "PID [project-id] - [last_name]" into the textarea field labeled "Edit"
+    And I click on the button labeled "Update & Close Editor"
     And I select 'coo_sign1 "Coordinator\'s Signature"' in the dropdown field labeled "Signature field #1"
     And I check the checkbox labeled "Save to specified field"
     And I select "coo_sign" in the dropdown field labeled "Save to specified field:"
@@ -109,7 +111,7 @@ Feature: User Interface: The system shall support the e-Consent Framework to cus
     When I locate the bubble for the "Pdfs And Combined Signatures Pdf" instrument on event "Event 1" for record ID "1" and click on the bubble
     And I should see "Editing existing Record ID 1."
     Then I should see "Custom_" in the row labeled "Participant Consent file"
-    Then I should see "pid13_formCoordinatorSign..."
+    Then I should see "pid13_formCoordinator_Sig..."
 
   Scenario: Verification e-Consent saved and logged correctly
       ##VERIFY_FiRe
@@ -123,5 +125,10 @@ Feature: User Interface: The system shall support the e-Consent Framework to cus
     When I click on the link labeled "Logging"
     Then I should see a table header and rows containing the following values in the logging table:
       | Username            | Action                    | List of Data Changes OR Fields Exported                                                                                                         |
-      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" identifier = "email@test.edu" event = "event_1_arm_1" instrument = "participant_consent" snapshot_id = "1" snapshot_file = "Custom_ |
+      | [survey respondent] | e-Consent Certification 1 | e-Consent Certification record = "1" instrument = "participant_consent" event = "event_1_arm_1" instance = "1" snapshot_id = "1" snapshot_file = "Custom_ |
+
+    #This checks the same line as above, but checks a value further down below a dated value that we can't currently match in a test
+    Then I should see a table header and rows containing the following values in the logging table:
+      | Username            | Action                    | List of Data Changes OR Fields Exported |
+      | [survey respondent] | e-Consent Certification 1 | identifier = "email@test.edu"           |
 #END

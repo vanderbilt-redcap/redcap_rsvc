@@ -11,7 +11,7 @@ Feature: A.2.3.0400. Assign administrators and account managers
         And I enable the Administrator Privilege "Access to all projects and data with maximum user privileges" for a new administrator
         And I enable the Administrator Privilege "Access to Control Center dashboards" for a new administrator
         And I click on the button labeled "Add"
-        Then I should see 'The user "Test_User1" has now been granted one or more administrator privileges'
+        Then I should see 'User "Test_User1" has been granted administrator privileges'
         And I click on the button labeled "OK"
 
         Given I logout

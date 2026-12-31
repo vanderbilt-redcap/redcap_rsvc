@@ -32,7 +32,7 @@ Feature: B.2.6.0600. User Interface: The system shall support instrument level d
 
     When I click on the button labeled "Close"
     And I click on the button labeled "Save Changes"
-    Then I should see 'User "test_user1" was successfully edited'
+    Then I should see 'The project rights for user "test_user1" were successfully updated'
 
     Given I logout
     And I login to REDCap with the user "Test_User1"
@@ -57,7 +57,7 @@ Scenario: B.2.6.0600. User Interface: The system shall support instrument level 
     ##ACTION: Configure instrument-level delete privilege
     When I check the checkbox in the column labeled "Delete" and the row labeled "Consent"
     And I click on the button labeled "Save Changes"
-    Then I should see 'User "test_user1" was successfully edited'
+    Then I should see 'The project rights for user "test_user1" were successfully updated'
 
     ##VERIFY_LOG: Verify Update user rights
     And I click on the link labeled "Logging"
@@ -76,7 +76,7 @@ Scenario: B.2.6.0600. User Interface: The system shall support instrument level 
     Then I should see a button labeled "Delete data for THIS FORM only"
 
     When I click on the button labeled "Delete data for THIS FORM only"
-    Then I should see 'DELETE ALL DATA ON THIS FORM FOR RECORD "1"?'
+    Then I should see 'Delete all data on this form for record “1”?'
 
     When I click on the button labeled "Delete data for THIS FORM only"
     And I click on the link labeled "Logging"
